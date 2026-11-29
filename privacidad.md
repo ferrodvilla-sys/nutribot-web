@@ -9,7 +9,7 @@ permalink: /privacidad/
 # Política de privacidad de Nutribot
 
 
-Última actualización: 17 de noviembre de 2026.
+Última actualización: 29 de noviembre de 2026.
 
 ## 1. Responsable
 
@@ -24,6 +24,7 @@ Contacto: nutribotappl@gmail.com
 - **Control de peso:** el peso que apuntas cada día. Para enseñarte cómo cambia en la app y en tus informes.
 - **Actividad:** si apuntas cómo te has movido o un ejercicio (tipo, minutos e intensidad). Para ajustar tus calorías de ese día. Se borra con tu peso o con tu cuenta.
 - **Foto de la carta de un restaurante:** el texto se lee en tu propio móvil y la foto no se envía a ningún sitio, salvo que tú pulses «¿Algo ha salido mal? Avísanos».
+- **Micrófono (decir lo que has comido):** solo se usa cuando pulsas el botón 🎤. Lo que dices lo convierte en texto el reconocimiento de voz de tu teléfono (normalmente el de Google, que puede procesarlo en sus servidores), y a Nutribot solo le llega ese texto, como si lo hubieras escrito. No se guarda ninguna grabación. Si corriges un alimento que no entendimos bien, enviamos solo la palabra dicha y el alimento elegido, sin tu email ni tu nombre, para mejorar el dictado para todos.
 - **«¿Algo ha salido mal? Avísanos» (carta de restaurante):** si lo pulsas, enviamos el texto que leyó tu móvil de la carta (con la posición de cada línea) y los platos que te salieron, sin tu email ni tu nombre. Si en tu perfil tienes alergias o intolerancias, no se envía el color de cada plato. La foto de la carta solo se envía si marcas «Incluir la foto de la carta»: fotografía solo la carta, sin personas. Lo usamos para corregir errores al leer cartas; guardamos como mucho los 300 últimos envíos y las fotos solo de los 15 últimos.
 - **Alergias e intolerancias:** son datos de salud. Para avisarte al escanear productos.
 - **Lo que comes y escaneas:** productos, cantidades, horas. Para tu historial e informes.
@@ -61,6 +62,7 @@ No vendemos tus datos ni los usamos para publicidad. Solo los tratan estos prove
 - **Google Play** (pagos y suscripciones).
 - **Google** (solo si eliges entrar con Google: comprueba que la cuenta es tuya).
 - **Resend** (envío de correos: códigos, respuestas a tus sugerencias, correos sobre tu cuenta y, si los pides, consejos y novedades).
+- **El reconocimiento de voz de tu teléfono** (normalmente Google), solo si usas el micrófono: convierte tu voz en texto.
 - **Expo y Google Firebase Cloud Messaging** (solo si aceptas los avisos de novedades: hacen llegar el aviso a tu móvil).
 - **Anthropic** (herramienta de inteligencia artificial que usamos para revisar fuera de la app los avisos marcados, las fotos de productos, las cartas mal leídas que nos envías, las búsquedas sin resultado y, solo si lo has activado, los datos agrupados de «Ayuda a mejorar las pistas para todos»). Solo recibe lo necesario para esa revisión, nunca tu email ni tu nombre. La app no usa inteligencia artificial para hablar contigo ni para darte consejos.
 - **Open Food Facts:** al escanear o buscar, la app consulta su base de datos con el código de barras o el texto buscado. No se envían tus datos de cuenta ni de salud. Si usas «Ayúdanos a añadirlo», las fotos y el nombre y la marca del producto se publican en Open Food Facts con su licencia libre, para que cualquiera pueda usarlos; desde Nutribot no podemos borrarlos después, pero puedes pedirlo a Open Food Facts.
