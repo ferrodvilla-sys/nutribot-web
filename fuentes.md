@@ -28,6 +28,7 @@ Nutribot lo hace un equipo de desarrollo, no de nutricionistas. Por eso no nos i
 - Verde («bajo en»): azúcar hasta 5 g, sal hasta 0,3 g y grasas saturadas hasta 1,5 g, como las declaraciones del Reglamento (CE) 1924/2006. Fibra: «fuente de fibra» desde 3 g, «alto en fibra» desde 6 g.
 - Rojo en sal (más de 1,5 g) y en saturadas (más de 5 g): los cortes de «alto» de la agencia de alimentos del Reino Unido (FSA).
 - Rojo en azúcar: más de 15 g. Es un corte nuestro, más estricto que el británico (22,5 g). En bebidas, más de 8 g por 100 ml (tramo alto del impuesto británico a las bebidas azucaradas).
+- El azúcar propio de la fruta entera, la verdura, las legumbres y la leche o el yogur naturales no lleva semáforo ni cuenta como «azúcar a vigilar», igual en la ficha que en el informe.
 
 ## Puntuación de 0 a 100
 
@@ -58,6 +59,8 @@ Nutribot lo hace un equipo de desarrollo, no de nutricionistas. Por eso no nos i
 - Solo compara con el periodo anterior si hay al menos 3 días con comidas apuntadas.
 - Carga FODMAP del día: alta con 3 o más alimentos del mismo grupo o 6 en total; media con 2 del mismo grupo o 4 en total. Las cantidades pequeñas cuentan la mitad.
 - Ultraprocesado: parte de tus calorías que viene de productos NOVA 4. Agua: 8 vasos al día o el objetivo de tu perfil.
+- Barras: en azúcar, sal y saturadas, verde por debajo del 80 % del máximo, ámbar hasta el 100 % y rojo si te pasas. En fibra, proteína y agua, verde desde el 90 % del objetivo, ámbar desde el 60 % y rojo por debajo; el día de hoy, mientras no acaba, sin rojo.
+- Fibra: en cuántos días acabados llegaste a tu objetivo y qué alimento te dio más. Con FODMAP en tu perfil, las ideas para subirla son de fibra que suele sentar bien (avena, kiwi, zanahoria, quinoa, chía o lino), poco a poco y con agua.
 
 ## Análisis del peso
 
