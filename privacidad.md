@@ -9,7 +9,7 @@ permalink: /privacidad/
 # Política de privacidad de Nutribot
 
 
-Última actualización: 29 de noviembre de 2026.
+Última actualización: 1 de diciembre de 2026.
 
 ## 1. Responsable
 
@@ -24,15 +24,15 @@ Contacto: nutribotappl@gmail.com
 - **Control de peso:** el peso que apuntas cada día. Para enseñarte cómo cambia en la app y en tus informes.
 - **Actividad:** si apuntas cómo te has movido o un ejercicio (tipo, minutos e intensidad). Para ajustar tus calorías de ese día. Se borra con tu peso o con tu cuenta.
 - **Foto de la carta de un restaurante:** el texto se lee en tu propio móvil y la foto no se envía a ningún sitio, salvo que tú pulses «¿Algo ha salido mal? Avísanos».
-- **Micrófono (decir lo que has comido):** solo se usa cuando pulsas el botón 🎤. Lo que dices lo convierte en texto el reconocimiento de voz de tu teléfono (normalmente el de Google, que puede procesarlo en sus servidores), y a Nutribot solo le llega ese texto, como si lo hubieras escrito. No se guarda ninguna grabación. Si corriges un alimento que no entendimos bien, enviamos solo la palabra dicha y el alimento elegido, sin tu email ni tu nombre, para mejorar el dictado para todos.
+- **Micrófono (decir lo que has comido):** solo se usa cuando pulsas el botón 🎤. Lo que dices lo convierte en texto el reconocimiento de voz de tu teléfono (el de Google en Android o el de Apple en iPhone, que pueden procesarlo en sus servidores), y a Nutribot solo le llega ese texto, como si lo hubieras escrito. No se guarda ninguna grabación. Si corriges un alimento que no entendimos bien, enviamos solo la palabra dicha y el alimento elegido, sin tu email ni tu nombre, para mejorar el dictado para todos.
 - **«¿Algo ha salido mal? Avísanos» (carta de restaurante):** si lo pulsas, enviamos el texto que leyó tu móvil de la carta (con la posición de cada línea) y los platos que te salieron, sin tu email ni tu nombre. Si en tu perfil tienes alergias o intolerancias, no se envía el color de cada plato. La foto de la carta solo se envía si marcas «Incluir la foto de la carta»: fotografía solo la carta, sin personas. Lo usamos para corregir errores al leer cartas; guardamos como mucho los 300 últimos envíos y las fotos solo de los 15 últimos.
 - **Alergias e intolerancias:** son datos de salud. Para avisarte al escanear productos.
 - **Lo que comes y escaneas:** productos, cantidades, horas. Para tu historial e informes.
 - **Bienestar y síntomas:** cómo te encuentras, síntomas e intensidad. Son datos de salud. Para mostrarte pistas en Patrones, la Prueba guiada y tus informes, comparándolos con lo que comes. **Son asociaciones orientativas, nunca un diagnóstico.**
 - **Pruebas guiadas:** el alimento elegido y las fechas. Para comparar tus síntomas antes, durante y después.
 - **Sugerencias que nos envías:** el mensaje y tu email. Se guardan y se envían por correo solo para responderte.
-- **Suscripción:** si estás suscrito y qué plan. No vemos ni guardamos los datos de tu tarjeta; el pago lo gestiona Google Play.
-- **Identificador del dispositivo Android:** solo para evitar que la prueba gratuita se repita sin fin.
+- **Suscripción:** si estás suscrito y qué plan. No vemos ni guardamos los datos de tu tarjeta; el pago lo gestiona Google Play o, en iPhone, la App Store de Apple.
+- **Identificador del dispositivo Android:** solo para evitar que la prueba gratuita se repita sin fin. En iPhone no se usa ningún identificador del dispositivo.
 - **Recuento anónimo de uso:** contamos cuántas veces al día se abre la app, se escanea un producto o se abre la pantalla de crear cuenta, también si usas la app sin cuenta. Solo se guarda el total de cada día: ni quién eres, ni qué productos escaneas, ni ningún dato de tu móvil. Sirve para saber si la app es útil y mejorarla.
 - **Notificaciones:** si las activas, el aviso diario de Bienestar y el aviso de fin de prueba se programan en tu propio móvil.
 - **Avisos de novedades:** si aceptas recibirlos, guardamos el código de tu móvil para mandarle avisos (consejos y novedades, como mucho uno a la semana) y, si tienes cuenta, a qué cuenta pertenece. Puedes quitarlos cuando quieras en Cuenta → Preferencias o en los ajustes del móvil.
@@ -59,11 +59,12 @@ No vendemos tus datos ni los usamos para publicidad. Solo los tratan estos prove
 - **Render** (servidor de la app).
 - **MongoDB Atlas** (base de datos).
 - **RevenueCat** (estado de la suscripción).
-- **Google Play** (pagos y suscripciones).
+- **Google Play** (pagos y suscripciones en Android).
+- **Apple App Store** (pagos y suscripciones en iPhone).
 - **Google** (solo si eliges entrar con Google: comprueba que la cuenta es tuya).
 - **Resend** (envío de correos: códigos, respuestas a tus sugerencias, correos sobre tu cuenta y, si los pides, consejos y novedades).
-- **El reconocimiento de voz de tu teléfono** (normalmente Google), solo si usas el micrófono: convierte tu voz en texto.
-- **Expo y Google Firebase Cloud Messaging** (solo si aceptas los avisos de novedades: hacen llegar el aviso a tu móvil).
+- **El reconocimiento de voz de tu teléfono** (Google en Android, Apple en iPhone), solo si usas el micrófono: convierte tu voz en texto.
+- **Expo, Google Firebase Cloud Messaging y Apple Push Notification service** (solo si aceptas los avisos de novedades: hacen llegar el aviso a tu móvil).
 - **Anthropic** (herramienta de inteligencia artificial que usamos para revisar fuera de la app los avisos marcados, las fotos de productos, las cartas mal leídas que nos envías, las búsquedas sin resultado y, solo si lo has activado, los datos agrupados de «Ayuda a mejorar las pistas para todos»). Solo recibe lo necesario para esa revisión, nunca tu email ni tu nombre. La app no usa inteligencia artificial para hablar contigo ni para darte consejos.
 - **Open Food Facts:** al escanear o buscar, la app consulta su base de datos con el código de barras o el texto buscado. No se envían tus datos de cuenta ni de salud. Si usas «Ayúdanos a añadirlo», las fotos y el nombre y la marca del producto se publican en Open Food Facts con su licencia libre, para que cualquiera pueda usarlos; desde Nutribot no podemos borrarlos después, pero puedes pedirlo a Open Food Facts.
 
