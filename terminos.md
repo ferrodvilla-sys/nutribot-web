@@ -8,11 +8,11 @@ permalink: /terminos/
 
 # Términos y condiciones de Nutribot
 
-Última actualización: 14 de noviembre de 2026.
+Última actualización: 1 de diciembre de 2026.
 
 ## 1. Quién presta el servicio
 
-Nutribot es una aplicación para Android desarrollada por {{ site.titular }}. Contacto: [{{ site.contact_email }}](mailto:{{ site.contact_email }}).
+Nutribot es una aplicación para Android e iPhone desarrollada por {{ site.titular }}. Contacto: [{{ site.contact_email }}](mailto:{{ site.contact_email }}).
 
 ## 2. Qué es Nutribot
 
@@ -36,13 +36,13 @@ Eres responsable de que los datos que apuntas sean correctos y de mantener tu co
 
 - Al crear la cuenta tienes 30 días con todas las funciones gratis, sin tarjeta.
 - Al acabar la prueba, si no te suscribes, puedes seguir usando gratis el escáner con avisos de alergias e intolerancias. El resto de funciones (apuntar comidas, Bienestar, pistas, informes, comparador y pruebas guiadas) necesita la suscripción Premium.
-- Premium se contrata dentro de la app a través de Google Play, en plan mensual o anual, al precio que se muestra antes de confirmar el pago.
-- **La suscripción se renueva automáticamente** al final de cada periodo al mismo precio, salvo que la canceles al menos 24 horas antes en Google Play → Pagos y suscripciones. No hay permanencia.
-- El cobro, la facturación y las devoluciones los gestiona Google Play según sus condiciones.
+- Premium se contrata dentro de la app a través de Google Play (Android) o del App Store de Apple (iPhone), en plan mensual o anual, al precio que se muestra antes de confirmar el pago.
+- **La suscripción se renueva automáticamente** al final de cada periodo al mismo precio, salvo que la canceles al menos 24 horas antes: en Android, en Google Play → Pagos y suscripciones; en iPhone, en Ajustes → tu nombre → Suscripciones. No hay permanencia.
+- El cobro, la facturación y las devoluciones los gestiona Google Play o Apple según sus condiciones.
 
 ## 7. Derecho de desistimiento
 
-Como consumidor, tienes 14 días desde la contratación para desistir. Al pedir que Premium empiece a funcionar de inmediato aceptas que el servicio se presta desde ese momento, lo que puede limitar este derecho según la ley. Para solicitar un reembolso, usa Google Play o escríbenos a [{{ site.contact_email }}](mailto:{{ site.contact_email }}).
+Como consumidor, tienes 14 días desde la contratación para desistir. Al pedir que Premium empiece a funcionar de inmediato aceptas que el servicio se presta desde ese momento, lo que puede limitar este derecho según la ley. Para solicitar un reembolso, usa Google Play o Apple (reportaproblem.apple.com) o escríbenos a [{{ site.contact_email }}](mailto:{{ site.contact_email }}).
 
 ## 8. Uso correcto
 
