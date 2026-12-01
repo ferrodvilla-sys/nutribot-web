@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Fuentes y cómo calculamos
-description: De dónde salen las reglas de Nutribot: reglamentos europeos, OMS, EFSA, NOVA y más. Sin inteligencia artificial.
+description: De dónde salen las reglas de Nutribot: reglamentos europeos, OMS, EFSA, NOVA y más. Los avisos, con reglas fijas.
 permalink: /fuentes/
 ---
 
@@ -9,7 +9,7 @@ permalink: /fuentes/
 
 # Fuentes y cómo calculamos
 
-Nutribot no usa inteligencia artificial: los avisos salen de reglas fijas con los datos de la etiqueta. Es una orientación y no sustituye a tu médico ni a tu dietista.
+Los avisos de Nutribot salen de reglas fijas con los datos de la etiqueta. Solo las fotos con IA (de una carta, una etiqueta o tu plato) las lee una inteligencia artificial, para pasar a texto lo que se ve; los avisos los sigue calculando la app con sus reglas. Es una orientación y no sustituye a tu médico ni a tu dietista.
 
 Nutribot lo hace un equipo de desarrollo, no de nutricionistas. Por eso no nos inventamos los criterios: nos hemos documentado a fondo y cada regla se apoya en una fuente pública y reconocida (reglamentos europeos, OMS, EFSA, universidades). Aquí tienes lo que hace la app y de dónde sale cada regla. El mismo texto está también dentro de la app, en Cuenta → «Fuentes y cómo calculamos» (desde la próxima versión).
 
