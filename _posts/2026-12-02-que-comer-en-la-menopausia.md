@@ -84,4 +84,6 @@ Dicho esto, **cada mujer es distinta**. Algunas notan que el **alcohol**, el **c
 
 Con Nutribot puedes **apuntar lo que comes** y **cómo te encuentras** cada día. Con los días, **Patrones** te dice si algo coincide con cómo estás. Son pistas para comentar con tu médico, no diagnósticos.
 
+Si en tu perfil marcas **Menopausia**, Nutribot tiene en cuenta esta etapa en sus consejos: te recuerda el calcio, la proteína en cada comida y la fibra, te avisa de las grasas saturadas, y en **¿Qué tal?** apuntas los sofocos y el sueño para encontrar qué los provoca.
+
 Al **escanear** en el súper ves de un vistazo la proteína, la fibra, el azúcar y las grasas de cada producto, y con **«¿Cuál elijo?»** te ordena los mejores para ti.
