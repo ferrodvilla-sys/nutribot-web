@@ -9,7 +9,7 @@ permalink: /privacidad/
 # Política de privacidad de Nutribot
 
 
-Última actualización: 1 de diciembre de 2026.
+Última actualización: 2 de diciembre de 2026.
 
 ## 1. Responsable
 
@@ -23,7 +23,7 @@ Contacto: nutribotappl@gmail.com
 - **Perfil:** edad, sexo, peso, altura, actividad y objetivo. Para calcular tus objetivos de nutrientes.
 - **Control de peso:** el peso que apuntas cada día. Para enseñarte cómo cambia en la app y en tus informes.
 - **Actividad:** si apuntas cómo te has movido o un ejercicio (tipo, minutos e intensidad). Para ajustar tus calorías de ese día. Se borra con tu peso o con tu cuenta.
-- **Foto de la carta de un restaurante:** el texto se lee en tu propio móvil y la foto no se envía a ningún sitio, salvo que tú pulses «¿Algo ha salido mal? Avísanos».
+- **Foto de la carta de un restaurante:** si la lectura es con IA, la foto se envía para leerla y se borra al momento (ver «Anthropic», más abajo). Si no, el texto se lee en tu propio teléfono y la foto no se envía a ningún sitio, salvo que tú pulses «¿Algo ha salido mal? Avísanos».
 - **Micrófono (decir lo que has comido):** solo se usa cuando pulsas el botón 🎤. Lo que dices lo convierte en texto el reconocimiento de voz de tu teléfono (el de Google en Android o el de Apple en iPhone, que pueden procesarlo en sus servidores), y a Nutribot solo le llega ese texto, como si lo hubieras escrito. No se guarda ninguna grabación. Si corriges un alimento que no entendimos bien, enviamos solo la palabra dicha y el alimento elegido, sin tu email ni tu nombre, para mejorar el dictado para todos.
 - **«¿Algo ha salido mal? Avísanos» (carta de restaurante):** si lo pulsas, enviamos el texto que leyó tu móvil de la carta (con la posición de cada línea) y los platos que te salieron, sin tu email ni tu nombre. Si en tu perfil tienes alergias o intolerancias, no se envía el color de cada plato. La foto de la carta solo se envía si marcas «Incluir la foto de la carta»: fotografía solo la carta, sin personas. Lo usamos para corregir errores al leer cartas; guardamos como mucho los 300 últimos envíos y las fotos solo de los 15 últimos.
 - **Alergias e intolerancias:** son datos de salud. Para avisarte al escanear productos.

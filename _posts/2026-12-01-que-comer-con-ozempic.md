@@ -2,8 +2,10 @@
 title: "Qué comer con Ozempic, Wegovy o Mounjaro: proteína, náuseas y la compra"
 description: "Si tomas un medicamento GLP-1 y comes mucho menos, lo importante es que cada bocado cuente: cuánta proteína tomar, qué hacer con las náuseas y el estreñimiento y cómo elegir en el súper."
 image: /assets/img/posts/que-alimentos-sacian-mas.jpg
+redirect_from:
+  - /blog/que-comer-si-tomas-medicacion-glp-1/
+last_modified_at: 2026-12-02
 tema: Hábitos
-redirect_from: /blog/que-comer-si-tomas-medicacion-glp-1/
 etiquetas: [hinchazon, gases]
 keywords: [qué comer con ozempic, dieta ozempic, qué comer con wegovy, qué comer con mounjaro, alimentación semaglutida, proteína con ozempic, náuseas ozempic qué comer, estreñimiento ozempic, poco apetito qué comer, GLP-1 alimentación]
 medico:
@@ -85,7 +87,7 @@ Cuando comes poco, conviene mirar los productos de otra forma: no solo «cuánta
 - Mejor **pan integral con queso fresco o pavo** que un bollo.
 - Deja para ocasiones los **ultraprocesados, los dulces y las bebidas azucaradas**: llenan poco hueco con muchas calorías vacías.
 
-Con Nutribot puedes **escanear** los productos y ver su proteína, fibra, azúcar y grasas, **comparar** varios en el súper y **apuntar** lo que comes para ver si llegas a la proteína del día. Y si apuntas cómo te sienta, te ayuda a ver **qué te da náuseas o te sienta pesado**. Son pistas para comentar con tu médico, no diagnósticos.
+Con Nutribot puedes **escanear** los productos y ver su proteína, fibra, azúcar y grasas, **comparar** varios en el súper y **apuntar** lo que comes para ver si llegas a la proteína del día. Y si apuntas cómo te sienta, te ayuda a ver **qué coincide con las náuseas o la pesadez**. Son pistas para comentar con tu médico, no diagnósticos.
 
 ## Lo que no debes hacer
 

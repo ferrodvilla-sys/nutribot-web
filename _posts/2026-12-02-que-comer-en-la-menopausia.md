@@ -1,97 +1,87 @@
 ---
-title: "Qué comer en la menopausia: huesos, cintura, sofocos y qué te sienta mal"
-description: "En la menopausia cambian el peso, los huesos y el corazón, y aparecen sofocos y peor sueño. Qué comer, cuánto calcio, qué suele empeorar los sofocos y cómo descubrir qué te sienta mal a ti."
-image: /assets/img/posts/sano-para-todos.jpg
+title: "Qué comer en la menopausia: huesos, músculo, corazón y los sofocos"
+description: "Lo que recomiendan los expertos para comer en la menopausia: calcio, vitamina D, proteína, fibra y omega-3, y qué dice la ciencia sobre la comida y los sofocos."
+image: /assets/img/posts/que-comer-en-la-menopausia.jpg
 tema: Hábitos
 etiquetas: [hinchazon]
-keywords: [qué comer en la menopausia, dieta menopausia, alimentación menopausia, sofocos alimentos, alimentos que empeoran los sofocos, calcio menopausia, menopausia y peso, grasa abdominal menopausia, menopausia hinchazón, menopausia colesterol]
+keywords: [qué comer en la menopausia, alimentación menopausia, dieta menopausia, calcio menopausia, alimentos para la menopausia, menopausia y sofocos comida, menopausia hinchazón, proteína menopausia, menopausia peso cintura]
 medico:
   - "Tienes sangrados después de llevar un año sin regla."
-  - "Los sofocos, el insomnio o el ánimo bajo no te dejan hacer vida normal."
-  - "Quieres valorar tratamiento hormonal u otros tratamientos para los síntomas."
-  - "Te preocupa tu salud ósea (fracturas, antecedentes familiares de osteoporosis) o te han dicho que tienes el colesterol o la tensión altos."
+  - "Los sofocos, el insomnio o el ánimo bajo te impiden hacer vida normal: hay tratamientos eficaces, con y sin hormonas."
+  - "Has tenido alguna fractura con un golpe pequeño, o te han dicho que tienes osteoporosis."
+  - "Quieres tomar suplementos de calcio, vitamina D o isoflavonas: mejor que te los indiquen."
 preguntas:
+  - p: "¿Qué alimentos son buenos en la menopausia?"
+    r: "Según la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN, 2026), los que aportan proteína (pescado, huevos, lácteos, legumbres, alimentos de soja), calcio (lácteos, sardinas con espina, garbanzos, alubias, almendras, kale), fibra (integrales, legumbres, fruta y verdura) y omega-3 (pescado, frutos secos, semillas de lino), dentro de una dieta tipo mediterránea."
   - p: "¿Cuánto calcio necesito en la menopausia?"
-    r: "En mujeres posmenopáusicas se suele recomendar entre 1.000 y 1.200 mg de calcio al día, mejor con la alimentación (lácteos, sardinas con espina, almendras, legumbres, verdura de hoja). Tu médico te dirá si necesitas suplemento de calcio o de vitamina D."
-  - p: "¿Qué alimentos empeoran los sofocos?"
-    r: "Los que más se señalan son el alcohol, la cafeína, el picante y las bebidas calientes. La evidencia no es fuerte y cambia mucho de una mujer a otra, así que lo útil es comprobar qué te pasa a ti: apunta lo que tomas y cómo pasas el día y la noche."
-  - p: "¿Por qué engordo en la menopausia si como lo mismo?"
-    r: "Con la edad y los cambios hormonales se gasta algo menos de energía y la grasa tiende a ir más a la tripa. Ayudan la proteína en cada comida, la fibra, moverse a diario y el ejercicio de fuerza, más que hacer dietas estrictas."
-  - p: "¿La soja quita los sofocos?"
-    r: "Algunas mujeres notan mejoría con soja o isoflavonas, pero la evidencia no es suficiente para recomendarlas de forma general. Si quieres probarlas, coméntalo con tu médico."
+    r: "La Autoridad Europea de Seguridad Alimentaria (EFSA) fija para los adultos 950 mg de calcio al día. Por ejemplo: un vaso de leche (unos 300 mg), dos yogures (unos 350 mg) y una lata pequeña de sardinas con espina (unos 300 mg) ya suman unos 950 mg."
+  - p: "¿Hay alimentos que quiten los sofocos?"
+    r: "No hay pruebas suficientes. La Sociedad Norteamericana de Menopausia (2023) no recomienda cambiar la dieta, tomar productos de soja ni suplementos para tratar los sofocos, porque los estudios no muestran que funcionen. Sí recomienda perder peso si hay sobrepeso, y hay tratamientos eficaces con y sin hormonas."
+  - p: "¿El café, el alcohol o el picante empeoran los sofocos?"
+    r: "Algunas mujeres lo notan y otras no. Evitarlos no ha demostrado servir como tratamiento general, pero si en tu caso coinciden, tiene sentido tomarlos menos. La forma de saberlo es apuntar qué tomas y cuándo tienes los sofocos, y mirar si coinciden."
 fuentes:
-  - nombre: "AESAN: hábitos alimentarios para prevenir riesgos durante la menopausia (2026)"
+  - nombre: "AESAN (Comité Científico): informe sobre hábitos alimentarios para prevenir riesgos en la menopausia, nota de prensa del 6 de marzo de 2026"
     url: https://www.dsca.gob.es/es/comunicacion/notas-prensa/informe-aesan-detalla-habitos-alimentarios-prevenir-riesgos-menopausia
-  - nombre: "Revista de Osteoporosis y Metabolismo Mineral: calcio y vitamina D en la mujer posmenopáusica"
-    url: https://scielo.isciii.es/pdf/romm/v17n2/1889-836X-romm-17-2-74.pdf
-  - nombre: "NHS: cambios de estilo de vida para la menopausia, en inglés"
-    url: https://www.nhs.uk/conditions/menopause/things-you-can-do/
-  - nombre: "British Dietetic Association: comer bien en la perimenopausia y la menopausia, en inglés"
-    url: https://www.bda.uk.com/resource/menopause-diet.html
-  - nombre: "British Nutrition Foundation: nutrición y menopausia, en inglés"
-    url: https://www.nutrition.org.uk/life-stages/women/menopause/managing-menopause-symptoms-with-nutrition-and-diet
+  - nombre: "Informe completo del Comité Científico de la AESAN (PDF)"
+    url: https://www.aesan.gob.es/AECOSAN/docs/documentos/publicaciones/revistas_comite_cientifico/comite_cientifico_42.pdf
+  - nombre: "The Menopause Society: 2023 Nonhormone Therapy Position Statement, comunicado de prensa (PDF, en inglés)"
+    url: https://menopause.org/wp-content/uploads/press-release/nonhormone-therapy-position-statement-release.pdf
+  - nombre: "EFSA: valores de referencia de calcio (2015, en inglés)"
+    url: https://www.efsa.europa.eu/en/efsajournal/pub/4101
 ---
 
-La menopausia no es una enfermedad, pero cambia el cuerpo: **los huesos pierden densidad, la grasa tiende a ir a la tripa, sube el riesgo del corazón** y muchas mujeres notan **sofocos, peor sueño, hinchazón o cambios de ánimo**. La alimentación no lo arregla todo, pero ayuda mucho.
+Con la menopausia bajan los estrógenos y el cuerpo cambia: se pierde **hueso** y **músculo** más deprisa, la grasa tiende a irse a la **cintura** y el **corazón** pierde parte de su protección. Lo que comes no lo para, pero sí ayuda a llevarlo mejor.
 
-**En resumen:** cuida el **calcio** (2-3 raciones al día de alimentos ricos en calcio) y la **vitamina D**, pon **proteína en cada comida**, sube la **fibra**, vigila las **grasas saturadas y la sal**, muévete a diario y haz **ejercicio de fuerza**. Y para los sofocos, la clave es descubrir **qué te los provoca a ti**: alcohol, café, picante o cenas copiosas son los sospechosos habituales.
+**En resumen:** en la menopausia cuentan sobre todo el **calcio y la vitamina D** (huesos), la **proteína** (músculo), la **fibra** y el **omega-3** (corazón y cintura), dentro de una dieta tipo **mediterránea**, con **ejercicio de fuerza** y **sin tabaco ni alcohol**. Sobre los **sofocos**, la ciencia es clara: **ningún alimento ni suplemento ha demostrado quitarlos**. Lo que sí puedes hacer es mirar si en tu caso algo coincide con ellos.
 
-## 1. Huesos: calcio y vitamina D
+## 1. Calcio y vitamina D: los huesos
 
-Al bajar los estrógenos se pierde masa ósea más deprisa, y con ella aumenta el riesgo de osteoporosis.
+Tras la menopausia el hueso se pierde más rápido. La Autoridad Europea de Seguridad Alimentaria (EFSA) fija **950 mg de calcio al día** para los adultos.
 
-- En mujeres posmenopáusicas se suelen recomendar **1.000-1.200 mg de calcio al día**, a ser posible con la comida.
-- Buenas fuentes: **leche, yogur y queso**, **sardinas o boquerones con espina**, **almendras**, **legumbres**, **semillas de chía o sésamo**, **col rizada y otras verduras de hoja**, y **bebidas vegetales enriquecidas** con calcio.
-- La **vitamina D** se forma sobre todo con el sol; en la comida está en el **pescado azul**, el **huevo** y algunos alimentos enriquecidos. Si necesitas suplemento, lo decide tu médico.
-- Lo que resta hueso: el exceso de **sal**, de **alcohol** y de **refrescos de cola**.
+Dónde está el calcio, según la AESAN:
 
-## 2. Cintura y peso: proteína y fibra
+- **Lácteos**: leche, yogur, queso. Si no toleras la lactosa, los **sin lactosa** tienen el mismo calcio, y los **quesos curados** apenas llevan lactosa.
+- **Sardinas en lata, con su espina.**
+- **Legumbres**: garbanzos y alubias.
+- **Almendras**, **semillas de chía** y **kale** (col rizada).
+- Bebidas vegetales y yogures de soja **enriquecidos en calcio** (mira la etiqueta: sin enriquecer, apenas llevan).
 
-Con el mismo comer de siempre, a muchas mujeres les sube el peso, sobre todo en la tripa.
+La **vitamina D** viene sobre todo del **sol**, y algo de los pescados grasos (salmón, sardina, caballa), los huevos y los alimentos enriquecidos. Si sales poco, coméntalo en tu próxima revisión.
 
-- **Proteína en cada comida** (huevo, pescado, carne magra, legumbre, yogur, queso fresco): sacia y ayuda a no perder músculo.
-- **Fibra**: verdura en comida y cena, fruta entera, legumbres e integrales.
-- Menos **ultraprocesados, dulces y bebidas azucaradas**.
-- **Ejercicio de fuerza** 2-3 veces por semana, además de caminar.
+## 2. Proteína: el músculo
 
-Mirar la **cintura** además del peso da una idea mejor de cómo va la grasa de la tripa, que es la que más importa para el corazón.
+Después de la menopausia se pierde **masa y fuerza muscular** más deprisa. La AESAN recomienda proteína de origen animal y vegetal, **incluidos los alimentos de soja**, para prevenirlo.
 
-## 3. Corazón: grasas saturadas, sal y fibra
+- Pon **algo de proteína en cada comida**: huevo, pescado, pollo, legumbres, tofu, yogur o queso fresco.
+- Y súmale **ejercicio de fuerza al menos dos veces por semana** (pesas, gomas, subir escaleras): sin él, la proteína sola protege mucho menos.
 
-El riesgo cardiovascular sube tras la menopausia.
+## 3. Fibra y omega-3: corazón y cintura
 
-- Menos **grasas saturadas**: embutidos, bollería, mantequilla, quesos curados, fritos.
-- **Aceite de oliva**, **frutos secos** y **pescado azul** como grasas de cada día.
-- Ojo con la **sal**: la tensión tiende a subir.
-- La **fibra soluble** (avena, legumbres, fruta) ayuda con el colesterol.
+- **Fibra**: integrales, legumbres, verdura y fruta con piel. La AESAN la relaciona con un mejor control del azúcar en sangre, menos grasa abdominal y menos riesgo de enfermedad del corazón y de diabetes.
+- **Omega-3**: pescado y marisco, aceite de oliva, frutos secos y semillas de lino.
+- **Menos grasas saturadas** (embutidos, bollería, mantequilla, quesos muy grasos) si te han dicho que tienes el colesterol alto.
 
-## 4. Sofocos y sueño: descubre tus desencadenantes
+Si con la fibra notas **gases o hinchazón**, súbela **poco a poco** y con agua. Si te pasa con algo concreto (legumbres, cebolla, algunas frutas), puede que te sienten mejor en raciones pequeñas.
 
-Los desencadenantes que más se citan son el **alcohol**, la **cafeína**, el **picante**, las **bebidas calientes** y las **cenas copiosas o tardías**. Pero la evidencia no es fuerte y cambia mucho de una mujer a otra: a unas el vino les da sofocos por la noche y a otras no.
+## 4. Los sofocos: lo que dice la ciencia
 
-Por eso, lo más útil no es una lista general, sino **comprobarlo en ti**:
+Hay que decirlo claro: **no hay ningún alimento que quite los sofocos**. La Sociedad Norteamericana de Menopausia revisó en 2023 todos los tratamientos sin hormonas y **no recomienda** para los sofocos:
 
-1. Apunta lo que comes y bebes, sobre todo en la cena.
-2. Por la mañana, anota cómo pasaste la noche: sofocos, sueño.
-3. A los pocos días verás si hay algo que coincide con tus noches malas.
+- **Cambiar la dieta** ni **evitar «desencadenantes»** como norma general.
+- **Productos de soja**, **suplementos** ni **remedios de herbolario**.
 
-Con **Nutribot** puedes hacerlo en segundos: apuntas lo que tomas (escaneando o escribiéndolo) y marcas cómo te sentó y cómo dormiste. Nutribot busca coincidencias, por ejemplo «los días con vino en la cena, más sofocos por la noche», y te propone una **prueba de 14 días** para comprobarlo. Son pistas en tus propios datos para comentar con tu médico, no diagnósticos.
+Lo que **sí** recomienda: **perder peso** si hay sobrepeso, y varios **tratamientos médicos** (con y sin hormonas) que funcionan. Si los sofocos te quitan el sueño o la calma, **habla con tu médico**: no tienes por qué aguantarlos.
 
-## 5. Digestión: hinchazón y estreñimiento
+Dicho esto, **cada mujer es distinta**. Algunas notan que el **alcohol**, el **café**, el **picante** o **cenar tarde** coinciden con sus sofocos o con dormir peor, y otras no notan nada. La única forma de saber qué te pasa a ti es **apuntarlo unos días y mirar si coincide**.
 
-Muchas mujeres notan más **hinchazón** o cambios de tránsito.
+## 5. Lo que mejor evitar
 
-- Sube la **fibra poco a poco** y bebe **agua**.
-- Si la hinchazón es frecuente, puede tener que ver con alimentos concretos (por ejemplo los ricos en FODMAP, como cebolla, ajo o algunas legumbres): aquí también ayuda apuntar y buscar coincidencias.
+- **Tabaco y alcohol**: la AESAN pide evitarlos. El alcohol, además, no ayuda al sueño ni a los huesos.
+- **Dietas milagro** «para la menopausia» y suplementos que prometen quitar los sofocos o la barriga: no hay pruebas de que funcionen.
+- **Comer muy poco** para no ganar peso: pierdes músculo y hueso. Mejor raciones normales, más verdura y más fuerza.
 
-## ¿Y la soja?
+## Con Nutribot: mira qué coincide en tu caso
 
-Algunas mujeres notan alivio con la **soja o las isoflavonas**, pero no hay evidencia suficiente para recomendarlas a todas. Si quieres probar, coméntalo con tu médico, sobre todo si tomas otros tratamientos.
+Con Nutribot puedes **apuntar lo que comes** y **cómo te encuentras** cada día. Con los días, **Patrones** te dice si algo coincide con cómo estás. Son pistas para comentar con tu médico, no diagnósticos.
 
-## Lo que no debes hacer
-
-- **No hagas dietas muy estrictas**: hacen perder músculo y hueso.
-- **No tomes suplementos de calcio o vitamina D por tu cuenta**, sin valorarlo con tu médico.
-- **No te fíes de productos milagro** «para la menopausia».
-
-Este artículo es información general. Para tu caso concreto, habla con tu médico o con un dietista-nutricionista.
+Al **escanear** en el súper ves de un vistazo la proteína, la fibra, el azúcar y las grasas de cada producto, y con **«¿Cuál elijo?»** te ordena los mejores para ti.
