@@ -16,7 +16,7 @@ Si nos cuentas qué móvil usas (Android o iPhone) y nos mandas una captura de p
 ## Preguntas frecuentes
 
 **¿Necesito cuenta para usar Nutribot?**
-No para escanear: el escáner con los avisos de tus alergias e intolerancias funciona sin cuenta y es gratis siempre. La cuenta hace falta para el diario, Bienestar, Patrones e informes.
+Sí, una cuenta gratis (con Google, Apple o tu email). Con ella, el escáner con los avisos de tus alergias e intolerancias es gratis para siempre.
 
 **¿Cuánto cuesta?**
 El escáner es gratis. El resto se puede probar gratis 7 días, sin tarjeta. Después, Premium cuesta {{ site.price_month }} al mes o {{ site.price_year }} al año.
