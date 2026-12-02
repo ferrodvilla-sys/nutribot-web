@@ -87,14 +87,7 @@ Cuando comes poco, conviene mirar los productos de otra forma: no solo «cuánta
 - Mejor **pan integral con queso fresco o pavo** que un bollo.
 - Deja para ocasiones los **ultraprocesados, los dulces y las bebidas azucaradas**: llenan poco hueco con muchas calorías vacías.
 
-## Nutribot, en modo «Tengo poco apetito»
-
-En tu perfil de Nutribot puedes marcar **«Tengo poco apetito»** (y, si quieres, el motivo: medicación GLP-1, la edad, un tratamiento u otro). Con eso la app cambia lo que te dice:
-
-- Te marca una **proteína mínima al día** y, si vas corto, te lo dice **antes que nada**, con ideas que encajan con tus alergias e intolerancias.
-- **No te dice «te quedan tantas calorías»** ni te felicita por comer poco: con poco apetito, el objetivo es nutrirte.
-- Al **escanear** o con **«¿Cuál elijo?»** en el súper, ves qué producto te da **más proteína y fibra por cada bocado**.
-- Si apuntas cómo te sienta, te ayuda a ver **qué coincide con las náuseas o la pesadez**. Son pistas para comentar con tu médico, no diagnósticos.
+Con Nutribot puedes **escanear** los productos y ver su proteína, fibra, azúcar y grasas, **comparar** varios en el súper y **apuntar** lo que comes para ver si llegas a la proteína del día. Y si apuntas cómo te sienta, te ayuda a ver **qué coincide con las náuseas o la pesadez**. Son pistas para comentar con tu médico, no diagnósticos.
 
 ## Lo que no debes hacer
 

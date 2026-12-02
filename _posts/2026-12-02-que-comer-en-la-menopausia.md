@@ -80,12 +80,8 @@ Dicho esto, **cada mujer es distinta**. Algunas notan que el **alcohol**, el **c
 - **Dietas milagro** «para la menopausia» y suplementos que prometen quitar los sofocos o la barriga: no hay pruebas de que funcionen.
 - **Comer muy poco** para no ganar peso: pierdes músculo y hueso. Mejor raciones normales, más verdura y más fuerza.
 
-## Con Nutribot: marca «Menopausia» en tu perfil
+## Con Nutribot: mira qué coincide en tu caso
 
-En tu perfil de Nutribot puedes marcar **«Menopausia»** entre lo que cuidas. Con eso la app:
+Con Nutribot puedes **apuntar lo que comes** y **cómo te encuentras** cada día. Con los días, **Patrones** te dice si algo coincide con cómo estás. Son pistas para comentar con tu médico, no diagnósticos.
 
-- Te enseña cada día **cuánto calcio llevas** y te propone alimentos con calcio que encajan con tus alergias e intolerancias (por ejemplo, **sin lactosa** si no la toleras).
-- Vigila las **grasas saturadas** y la **proteína** en tus consejos del día.
-- En **¿Qué tal?** puedes apuntar **sofocos**, **cómo duermes** y **tu ánimo**. Con los días, **Patrones** te dice si coinciden con el **alcohol**, el **café**, el **picante** o **cenar tarde**. Son pistas para comentar con tu médico, no diagnósticos.
-
-Al **escanear** en el súper ves de un vistazo el calcio, la proteína, la fibra, el azúcar y las grasas de cada producto, y con **«¿Cuál elijo?»** te ordena los mejores para ti.
+Al **escanear** en el súper ves de un vistazo la proteína, la fibra, el azúcar y las grasas de cada producto, y con **«¿Cuál elijo?»** te ordena los mejores para ti.

@@ -19,7 +19,7 @@ Si nos cuentas qué móvil usas (Android o iPhone) y nos mandas una captura de p
 No para escanear: el escáner con los avisos de tus alergias e intolerancias funciona sin cuenta y es gratis siempre. La cuenta hace falta para el diario, Bienestar, Patrones e informes.
 
 **¿Cuánto cuesta?**
-El escáner es gratis. El resto se puede probar gratis, sin tarjeta: al crear la cuenta, la app te dice cuántos días. Después, Premium cuesta {{ site.price_month }} al mes o {{ site.price_year }} al año.
+El escáner es gratis. El resto se puede probar gratis 30 días, sin tarjeta. Después, Premium cuesta {{ site.price_month }} al mes o {{ site.price_year }} al año.
 
 **¿Cómo cancelo la suscripción?**
 En Android, desde Google Play → Pagos y suscripciones. En iPhone, desde Ajustes → tu nombre → Suscripciones. Si cancelas, sigues teniendo Premium hasta el final del periodo pagado.

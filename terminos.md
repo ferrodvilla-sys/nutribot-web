@@ -8,7 +8,7 @@ permalink: /terminos/
 
 # Términos y condiciones de Nutribot
 
-Última actualización: 2 de diciembre de 2026.
+Última actualización: 1 de diciembre de 2026.
 
 ## 1. Quién presta el servicio
 
@@ -34,7 +34,7 @@ Eres responsable de que los datos que apuntas sean correctos y de mantener tu co
 
 ## 6. Prueba gratuita y suscripción
 
-- Al crear la cuenta tienes un periodo de prueba con todas las funciones gratis, sin tarjeta. La app te indica cuántos días al crear la cuenta, y esos días se respetan aunque después cambien para las cuentas nuevas.
+- Al crear la cuenta tienes 30 días con todas las funciones gratis, sin tarjeta.
 - Al acabar la prueba, si no te suscribes, puedes seguir usando gratis el escáner con avisos de alergias e intolerancias. El resto de funciones (apuntar comidas, Bienestar, pistas, informes, comparador y pruebas guiadas) necesita la suscripción Premium.
 - Premium se contrata dentro de la app a través de Google Play (Android) o del App Store de Apple (iPhone), en plan mensual o anual, al precio que se muestra antes de confirmar el pago.
 - **La suscripción se renueva automáticamente** al final de cada periodo al mismo precio, salvo que la canceles al menos 24 horas antes: en Android, en Google Play → Pagos y suscripciones; en iPhone, en Ajustes → tu nombre → Suscripciones. No hay permanencia.
