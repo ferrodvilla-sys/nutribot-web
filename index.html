@@ -71,7 +71,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
         <li><span>😊</span><div><strong>Siente:</strong> tripa, energía y hambre.</div></li>
         <li><span>💡</span><div><strong>Descubre</strong> tu resumen del día y de la semana, pistas e informes.</div></li>
       </ul>
-      <p class="ayuda-free">Todo gratis durante 30 días. Solo tu email, sin tarjeta.</p>
+      <p class="ayuda-free">Pruébalo todo gratis. Solo tu email, sin tarjeta.</p>
       <a class="btn btn-lg" href="{{ site.play_store_url }}">{% include icon.html name="play" %}Descargar en Google Play</a>
     </div>
     <div class="ayuda-otras">
@@ -97,7 +97,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
 <section class="home-video" aria-label="Vídeo: todo lo que hace Nutribot">
   <p class="kicker">Míralo en 30 segundos</p>
   <h2>Todo lo que hace Nutribot, de un vistazo</h2>
-  {% include video-caso.html slug="todo-nutribot" texto="Grabado en un teléfono real. El escáner es gratis para siempre; todo lo demás, 30 días gratis." %}
+  {% include video-caso.html slug="todo-nutribot" texto="Grabado en un teléfono real. El escáner es gratis para siempre; todo lo demás lo pruebas gratis." %}
 </section>
 
 <section class="home-video" aria-label="Vídeo: por qué nació Nutribot">
@@ -126,7 +126,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
   </div>
   <div class="steps-grid">
     <div class="step"><span class="step-n">1</span>{% include icon.html name="scan" %}<h3>Apunta lo que comes</h3><p>Escanea el código de barras o escribe lo que has comido tal cual, por ejemplo «paella y de postre un yogur», y Nutribot lo separa en ingredientes. Tus comidas de siempre se apuntan de un toque. Si algo lleva lo que te sienta mal, te avisa al momento. Y cada día ves cómo vas: la carga de FODMAP del día, proteína, fibra, calorías, y si quieres, sal y grasas saturadas.</p></div>
-    <div class="step"><span class="step-n">2</span>{% include icon.html name="calendar" %}<h3>Anota cómo te encuentras</h3><p>Un toque en Inicio para decir cómo te sientes hoy. Si algo va mal, apunta qué (gases, hinchazón, dolor de tripa, náuseas, reflujo, pesadez…) si fue leve, moderado o fuerte y cuándo empezó (después de comer, por la tarde…). También los días en que estás bien.</p></div>
+    <div class="step"><span class="step-n">2</span>{% include icon.html name="calendar" %}<h3>Anota cómo te encuentras</h3><p>Un toque en Hoy para decir cómo te sientes. Si algo va mal, apunta qué (gases, hinchazón, dolor de tripa, náuseas, reflujo, pesadez…) si fue leve, moderado o fuerte y cuándo empezó (después de comer, por la tarde…). También los días en que estás bien.</p></div>
     <div class="step"><span class="step-n">3</span>{% include icon.html name="search" %}<h3>Descubre pistas y compruébalas</h3><p>Nutribot te enseña qué coincide con tus días malos y te propone una prueba guiada para salir de dudas.</p></div>
   </div>
 </section>
@@ -148,7 +148,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
     <div class="feature-text">
       <span class="badge">{% include icon.html name="scan" %}En el restaurante</span>
       <h3>Haz una foto a la carta y elige mejor</h3>
-      <p>Haz una foto a la carta, o elige una de tu galería, y Nutribot la lee en tu propio teléfono. Entiende platos de muchas cocinas, agrupa las bebidas aparte y marca cada plato con un color. Si tienes alergias o intolerancias, el color te dice qué puede llevar y lo nombra, por ejemplo «gluten (trigo)»; y si por el nombre no está claro, te lo marca para que preguntes. Si no, te dice cómo encaja con tu objetivo y con lo que te queda del día.</p>
+      <p>Haz una foto a la carta, o elige una de tu galería, y Nutribot la lee con IA (la foto se borra en cuanto se lee). Entiende platos de muchas cocinas, agrupa las bebidas aparte y marca cada plato con un color. Si tienes alergias o intolerancias, el color te dice qué puede llevar y lo nombra, por ejemplo «gluten (trigo)»; y si por el nombre no está claro, te lo marca para que preguntes. Si no, te dice cómo encaja con tu objetivo y con lo que te queda del día.</p>
       <p>Cada plato lleva de 1 a 3 estrellas según tu objetivo, si es ligero, equilibrado o contundente y sus calorías aproximadas. Y arriba, «Tu menú para hoy»: primero, segundo y postre ya elegidos. Es una estimación por el nombre del plato, así que pregunta siempre a quien te atiende.</p>
     </div>
     {% include carta-demo.html modo="alergias" %}
@@ -251,7 +251,9 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
         <li>{% include icon.html name="check" %}Foto de la carta del restaurante, plato a plato</li>
         <li>{% include icon.html name="check" %}Escáner con avisos de alergias, intolerancias y tu propia lista</li>
         <li>{% include icon.html name="check" %}Mejores opciones para ti en cada producto</li>
-        <li>{% include icon.html name="check" %}Comparador de productos</li>
+        <li>{% include icon.html name="check" %}«¿Cuál elijo?»: compara productos del súper y platos de casa</li>
+        <li>{% include icon.html name="check" %}Foto a tu plato o a la etiqueta: te dice qué lleva</li>
+        <li>{% include icon.html name="check" %}Consejos para la menopausia, la tensión, el colesterol, el azúcar o el poco apetito</li>
         <li>{% include icon.html name="check" %}Ficha de alergias compartible</li>
       </ul>
       <a class="btn btn-block" href="{{ site.play_store_url }}">Descárgala gratis</a>
@@ -281,7 +283,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
   </details>
   <details>
     <summary>¿Me ayuda a elegir en un restaurante?</summary>
-    <p>Sí. Haz una foto a la carta o elígela de tu galería: Nutribot la lee en tu teléfono (la foto no se envía a ningún sitio) y marca cada plato con un color, por tus alergias o por tu objetivo, con estrellas, calorías aproximadas y un menú para hoy. Si un plato no está en la carta, escríbelo como lo dirías (por ejemplo, "lubina a la plancha con ensalada") y Nutribot lo separa en ingredientes. Todo sale del nombre del plato, no de la receta de la cocina, así que pregunta siempre a quien te atiende.</p>
+    <p>Sí. Haz una foto a la carta o elígela de tu galería: Nutribot la lee con IA (la foto se borra en cuanto se lee, y no se usa para entrenar a la IA) y marca cada plato con un color, por tus alergias o por tu objetivo, con estrellas, calorías aproximadas y un menú para hoy. Si un plato no está en la carta, escríbelo como lo dirías (por ejemplo, "lubina a la plancha con ensalada") y Nutribot lo separa en ingredientes. Todo sale del nombre del plato, no de la receta de la cocina, así que pregunta siempre a quien te atiende.</p>
   </details>
   <details>
     <summary>¿Nutribot diagnostica intolerancias?</summary>

@@ -2,6 +2,9 @@
 title: "Qué comer con Ozempic, Wegovy o Mounjaro: proteína, náuseas y la compra"
 description: "Si tomas un medicamento GLP-1 y comes mucho menos, lo importante es que cada bocado cuente: cuánta proteína tomar, qué hacer con las náuseas y el estreñimiento y cómo elegir en el súper."
 image: /assets/img/posts/que-alimentos-sacian-mas.jpg
+redirect_from:
+  - /blog/que-comer-si-tomas-medicacion-glp-1/
+last_modified_at: 2026-12-02
 tema: Hábitos
 etiquetas: [hinchazon, gases]
 keywords: [qué comer con ozempic, dieta ozempic, qué comer con wegovy, qué comer con mounjaro, alimentación semaglutida, proteína con ozempic, náuseas ozempic qué comer, estreñimiento ozempic, poco apetito qué comer, GLP-1 alimentación]
@@ -84,7 +87,14 @@ Cuando comes poco, conviene mirar los productos de otra forma: no solo «cuánta
 - Mejor **pan integral con queso fresco o pavo** que un bollo.
 - Deja para ocasiones los **ultraprocesados, los dulces y las bebidas azucaradas**: llenan poco hueco con muchas calorías vacías.
 
-Con Nutribot puedes **escanear** los productos y ver su proteína, fibra, azúcar y grasas, **comparar** varios en el súper y **apuntar** lo que comes para ver si llegas a la proteína del día. Y si apuntas cómo te sienta, te ayuda a ver **qué te da náuseas o te sienta pesado**. Son pistas para comentar con tu médico, no diagnósticos.
+## Nutribot, en modo «Tengo poco apetito»
+
+En tu perfil de Nutribot puedes marcar **«Tengo poco apetito»** (y, si quieres, el motivo: medicación GLP-1, la edad, un tratamiento u otro). Con eso la app cambia lo que te dice:
+
+- Te marca una **proteína mínima al día** y, si vas corto, te lo dice **antes que nada**, con ideas que encajan con tus alergias e intolerancias.
+- **No te dice «te quedan tantas calorías»** ni te felicita por comer poco: con poco apetito, el objetivo es nutrirte.
+- Al **escanear** o con **«¿Cuál elijo?»** en el súper, ves qué producto te da **más proteína y fibra por cada bocado**.
+- Si apuntas cómo te sienta, te ayuda a ver **qué coincide con las náuseas o la pesadez**. Son pistas para comentar con tu médico, no diagnósticos.
 
 ## Lo que no debes hacer
 
