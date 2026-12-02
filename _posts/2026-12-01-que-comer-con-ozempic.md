@@ -6,6 +6,7 @@ redirect_from:
   - /blog/que-comer-si-tomas-medicacion-glp-1/
 last_modified_at: 2026-12-02
 tema: Hábitos
+redirect_from: /blog/que-comer-si-tomas-medicacion-glp-1/
 etiquetas: [hinchazon, gases]
 keywords: [qué comer con ozempic, dieta ozempic, qué comer con wegovy, qué comer con mounjaro, alimentación semaglutida, proteína con ozempic, náuseas ozempic qué comer, estreñimiento ozempic, poco apetito qué comer, GLP-1 alimentación]
 medico:
