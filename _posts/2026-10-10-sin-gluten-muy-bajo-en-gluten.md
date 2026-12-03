@@ -1,4 +1,5 @@
 ---
+app_tema: gluten
 title: "\"Sin gluten\" y \"muy bajo en gluten\": qué significa cada sello"
 description: "Las dos menciones que la ley permite y la diferencia real entre ellas."
 image: /assets/img/posts/sin-gluten-muy-bajo-en-gluten.jpg

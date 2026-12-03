@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 title: "Test de intolerancias en la Seguridad Social: cuáles hay y cuáles no sirven"
 description: "Qué pruebas de intolerancia y alergia alimentaria hace la sanidad pública (lactosa, fructosa, celiaquía, alergias), cómo pedirlas y por qué no cubre los test de intolerancia IgG que se venden en farmacias e internet."
 image: /assets/img/posts/test-intolerancias-seguridad-social.jpg

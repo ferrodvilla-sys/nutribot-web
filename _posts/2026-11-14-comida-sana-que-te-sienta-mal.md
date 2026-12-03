@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 title: "Comida sana que te sienta mal: por qué un «excelente» puede no ser para ti"
 description: "Hummus, galletas sin azúcar, barritas de proteínas: productos con buena nota que a algunas personas les sientan mal. Por qué las puntuaciones generales no saben qué te pasa a ti y cómo revisar un producto en segundos."
 image: /assets/img/posts/sano-para-todos.jpg

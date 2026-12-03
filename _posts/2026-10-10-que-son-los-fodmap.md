@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 title: "Qué son los FODMAP y por qué no todo es gluten o lactosa"
 description: "Una explicación sencilla de los FODMAP y en qué alimentos comunes aparecen."
 image: /assets/img/posts/que-son-los-fodmap.jpg

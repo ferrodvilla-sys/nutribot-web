@@ -1,4 +1,5 @@
 ---
+app_tema: peso
 title: "Qué alimentos sacian más (y cuáles solo suman calorías)"
 description: "Por qué con las mismas calorías unos alimentos te llenan y otros no: las calorías por gramo, la fibra y la proteína, con ejemplos y cambios fáciles."
 image: /assets/img/posts/que-alimentos-sacian-mas.jpg

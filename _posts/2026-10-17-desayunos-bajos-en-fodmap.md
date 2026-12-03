@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 title: "Desayunos bajos en FODMAP: 7 ideas fáciles (con imágenes para guardar)"
 description: "Qué desayunar si sigues una dieta baja en FODMAP: siete ideas de supermercado, qué suele sentar mejor por la mañana y qué conviene vigilar. Con tres imágenes para guardar en el móvil."
 image: /assets/img/posts/desayunos-bajos-en-fodmap.jpg

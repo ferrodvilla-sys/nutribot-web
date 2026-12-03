@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 title: "Qué comer cuando tienes la tripa hinchada: menú de un día y semáforo de alimentos"
 description: "Un menú sencillo para los días de tripa hinchada, un semáforo con lo que suele sentar bien y lo que conviene dejar para otro día, y seis gestos que ayudan. Con tres imágenes para guardar."
 image: /assets/img/posts/que-comer-con-la-tripa-hinchada.jpg

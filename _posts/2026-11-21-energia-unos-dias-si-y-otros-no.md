@@ -1,4 +1,5 @@
 ---
+app_tema: sano
 title: "¿Por qué unos días tienes energía y otros te apagas?"
 description: "Tu cuerpo funciona como una red eléctrica: comida real, ultraprocesados, azúcar y tripa. Una forma sencilla de entender adónde va tu energía y cómo mirarlo en tu propio plato."
 image: /assets/img/posts/energia-red-electrica.jpg

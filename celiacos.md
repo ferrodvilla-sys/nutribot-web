@@ -1,4 +1,5 @@
 ---
+app_tema: gluten
 layout: landing
 title: "App para celíacos: gluten en los ingredientes al escanear"
 description: "Escanea en el súper y Nutribot revisa la lista de ingredientes real: si lleva gluten o solo «puede contener». Compara productos y enseña tu ficha en el restaurante. Empieza gratis, sin tarjeta."

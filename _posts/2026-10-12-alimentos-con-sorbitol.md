@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 title: "Intolerancia al sorbitol: síntomas y alimentos que lo llevan"
 description: "Síntomas de la intolerancia al sorbitol (gases, hinchazón, diarrea), qué frutas y productos llevan sorbitol y otros polioles, sus números E y cómo verlos en la etiqueta."
 image: /assets/img/posts/alimentos-con-sorbitol.jpg

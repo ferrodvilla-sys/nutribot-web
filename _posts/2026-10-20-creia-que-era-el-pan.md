@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 title: "«Creía que era el pan»: un ejemplo de cómo descubrir qué te hincha"
 description: "La historia de Laura, un caso de ejemplo: semanas de tripa hinchada, un diario de comidas y síntomas, una pista que no esperaba y una prueba guiada para comprobarla. Paso a paso, como lo hace Nutribot."
 image: /assets/img/posts/creia-que-era-el-pan.jpg

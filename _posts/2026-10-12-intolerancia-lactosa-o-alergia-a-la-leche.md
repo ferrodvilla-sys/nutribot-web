@@ -1,4 +1,5 @@
 ---
+app_tema: lactosa
 title: "Intolerancia a la lactosa o alergia a la leche: en qué se diferencian"
 description: "Una es un problema para digerir el azúcar de la leche y la otra una reacción a sus proteínas que puede ser grave. Cómo distinguirlas y qué mirar en la etiqueta."
 image: /assets/img/posts/intolerancia-lactosa-o-alergia-a-la-leche.jpg

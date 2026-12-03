@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 title: "¿Qué fruta da gases? Las que suelen sentar peor y las que suelen sentar mejor"
 description: "Por qué algunas frutas se relacionan con gases e hinchazón, cuáles suelen tolerarse mejor y cómo tomarlas sin renunciar a ellas."
 image: /assets/img/posts/fruta-que-da-gases.jpg

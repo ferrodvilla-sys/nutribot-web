@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 title: "Alimentos que dan más gases (y qué tomar en su lugar)"
 description: "Los alimentos que más gases suelen dar, con qué cambiarlos sin dejar de comer bien y trucos de cocina para que sienten mejor. Con tres imágenes para guardar."
 image: /assets/img/posts/alimentos-que-dan-mas-gases.jpg

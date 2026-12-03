@@ -1,4 +1,5 @@
 ---
+app_tema: alergias
 layout: landing
 title: "App de alergias alimentarias: escanea y detecta alérgenos sin falsas alarmas"
 description: "Marca tus alergias una vez y escanea. Nutribot revisa los ingredientes de cada producto y te avisa solo cuando toca. Los 14 alérgenos de la UE. Empieza gratis, sin tarjeta."

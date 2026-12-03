@@ -1,4 +1,5 @@
 ---
+app_tema: menopausia
 title: "Qué comer en la menopausia: huesos, músculo, corazón y los sofocos"
 description: "Lo que recomiendan los expertos para comer en la menopausia: calcio, vitamina D, proteína, fibra y omega-3, y qué dice la ciencia sobre la comida y los sofocos."
 image: /assets/img/posts/que-comer-en-la-menopausia.jpg

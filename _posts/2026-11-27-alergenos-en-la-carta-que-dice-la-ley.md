@@ -1,4 +1,5 @@
 ---
+app_tema: restaurante
 title: "Alérgenos en la carta: qué obliga la ley a bares y restaurantes"
 description: "Los 14 alérgenos obligatorios, cómo hay que informar (¿vale decirlo de palabra?), quién lo revisa y cómo cumplir sin complicarte. Explicado sin jerga."
 tema: Hostelería

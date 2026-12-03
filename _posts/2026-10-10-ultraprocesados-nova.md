@@ -1,4 +1,5 @@
 ---
+app_tema: sano
 title: "Ultraprocesados: qué son y cómo reconocerlos sin obsesionarte"
 description: "La clasificación NOVA explicada en cuatro grupos y un truco rápido para el súper."
 image: /assets/img/posts/ultraprocesados-nova.jpg

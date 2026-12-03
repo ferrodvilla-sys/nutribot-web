@@ -1,4 +1,5 @@
 ---
+app_tema: glp1
 title: "Qué comer con Ozempic, Wegovy o Mounjaro: proteína, náuseas y la compra"
 description: "Si tomas un medicamento GLP-1 y comes mucho menos, lo importante es que cada bocado cuente: cuánta proteína tomar, qué hacer con las náuseas y el estreñimiento y cómo elegir en el súper."
 image: /assets/img/posts/que-alimentos-sacian-mas.jpg

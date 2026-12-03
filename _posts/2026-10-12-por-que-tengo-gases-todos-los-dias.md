@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 title: "Tengo gases a todas horas: por qué pasa y qué puedes hacer"
 description: "Si tienes gases constantes, a todas horas, te contamos cuántos son normales, qué alimentos y hábitos suelen estar detrás y cuándo conviene consultar al médico."
 image: /assets/img/posts/por-que-tengo-gases-todos-los-dias.jpg

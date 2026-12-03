@@ -1,4 +1,5 @@
 ---
+app_tema: sano
 title: "Nutri-Score A… y aun así puede no ser para ti: el ejemplo de la avena"
 description: "Unos copos de avena integral sacan la mejor nota, A, y un 100 sobre 100. Pero llevan gluten. Qué mide de verdad el Nutri-Score, qué no mira y cómo saber en segundos si un producto es para ti."
 image: /assets/img/posts/nota-a-no-es-para-todos.jpg

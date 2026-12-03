@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 title: "La lista de la compra baja en FODMAP (con imágenes para guardar)"
 description: "Qué meter en el carro, qué cambiar en la cocina y qué palabras mirar en la etiqueta si sigues una dieta baja en FODMAP. Con tres imágenes para guardar en el móvil."
 image: /assets/img/posts/lista-compra-baja-en-fodmap.jpg

@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 title: "Legumbres sin gases: trucos para que te sienten mejor"
 description: "Por qué las legumbres dan gases y qué puedes hacer en la cocina y en el plato para tolerarlas mejor sin dejar de tomarlas."
 image: /assets/img/posts/legumbres-sin-gases.jpg

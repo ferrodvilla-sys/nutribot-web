@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 title: "Malabsorción de fructosa: qué es, en qué alimentos está y qué hacer"
 description: "La diferencia entre la malabsorción de fructosa y la intolerancia hereditaria, en qué alimentos hay más fructosa y su relación con el sorbitol."
 image: /assets/img/posts/intolerancia-a-la-fructosa.jpg

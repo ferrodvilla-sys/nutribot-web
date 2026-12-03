@@ -1,4 +1,5 @@
 ---
+app_tema: restaurante
 title: "Tabla de alérgenos para tu bar: cómo hacerla en 10 minutos (gratis y en PDF)"
 description: "Paso a paso para hacer la tabla de los 14 alérgenos de tu carta y el cartel para la pared, sin plantillas de Excel ni registrarte. Con los errores que más se repiten en cocina."
 tema: Hostelería

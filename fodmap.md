@@ -1,4 +1,5 @@
 ---
+app_tema: fodmap
 layout: landing
 title: "App para gases, hinchazón y FODMAP: diario de comidas y síntomas"
 description: "Apunta lo que comes y cómo te encuentras. Nutribot te enseña pistas entre tu comida y tus gases o hinchazón, con FODMAP, gluten, lactosa y aditivos. Empieza gratis, sin tarjeta."

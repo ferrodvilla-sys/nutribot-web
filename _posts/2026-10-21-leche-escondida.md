@@ -1,4 +1,5 @@
 ---
+app_tema: lactosa
 title: "«Pero si yo no tomo leche»: un ejemplo de cómo encontrar la leche escondida"
 description: "La historia de Marta, un caso de ejemplo: alérgica a la proteína de la leche, no la toma nunca y aun así le pica la boca algunos días. Así encontró la leche escondida en productos del súper, paso a paso, con el escáner de Nutribot."
 image: /assets/img/posts/leche-escondida.jpg
