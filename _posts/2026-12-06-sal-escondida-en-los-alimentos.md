@@ -26,6 +26,9 @@ Casi nunca es el salero. **La mayor parte de la sal que tomamos ya viene dentro 
 
 **En resumen:** la OMS recomienda **menos de 5 g de sal al día** (una cucharadita). Para no pasarte, mira la **sal por ración** en la etiqueta, elige versiones **bajas en sal** de lo que más comes y cocina con **especias, limón o ajo** en lugar de sal.
 
+
+{% include video-caso.html slug="reel-sal-escondida" texto="¿Las gulas, saladas? La sal que no sale del salero." %}
+
 ## Dónde se esconde la sal
 
 Estos son los alimentos que más sal suelen sumar en el día, no porque uno solo tenga muchísima, sino porque se comen **a menudo**:

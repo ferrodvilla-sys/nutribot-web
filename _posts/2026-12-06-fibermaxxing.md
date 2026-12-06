@@ -25,6 +25,9 @@ fuentes:
 
 **En resumen:** súmate al fibermaxxing, pero **con buen pie**. Sube la fibra **poco a poco**, **bebe agua**, repártela a lo largo del día y **elige la fibra que mejor te sienta a ti**. Así tienes lo bueno sin gases ni hinchazón.
 
+
+{% include video-caso.html slug="reel-fibermaxxing" texto="¿Sabes qué es el fibermaxxing? Súmate con buen pie." %}
+
 ## Qué es el fibermaxxing
 
 La idea es sencilla: que en cada plato haya algo con fibra. Fruta en el desayuno, legumbres o verdura en la comida, frutos secos o semillas para picar y cereales integrales en lugar de refinados.

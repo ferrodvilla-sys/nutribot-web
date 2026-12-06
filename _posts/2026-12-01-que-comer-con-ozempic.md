@@ -36,6 +36,9 @@ Los medicamentos GLP-1, como la semaglutida (Ozempic, Wegovy) o la tirzepatida (
 
 **En resumen:** con poco apetito, lo importante no es comer menos, sino **nutrirte con poco**. Prioriza la **proteína** en cada comida, haz **raciones pequeñas y frecuentes**, evita **fritos, comidas muy grasas y dulces** si te dan náuseas, **bebe agua** y sube la **fibra** poco a poco. Y combina todo con **ejercicio de fuerza**. Este artículo no sustituye a tu médico: la medicación, siempre con él.
 
+
+{% include video-caso.html slug="reel-poco-apetito" texto="Comes poco… ¿pero comes bien? Nutribot te avisa si vas corto de proteína." %}
+
 ## Por qué importa tanto qué comes
 
 Cuando se come mucho menos durante meses, es fácil quedarse corto de **proteína**, de algunas **vitaminas y minerales** y de **fibra**. Un consenso de cuatro sociedades científicas de EE. UU. publicado en 2025 señala tres riesgos principales con estos medicamentos: las molestias digestivas, la falta de nutrientes por comer poco y la **pérdida de músculo y hueso** junto con la grasa.
