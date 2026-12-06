@@ -62,7 +62,7 @@ Después de la menopausia se pierde **masa y fuerza muscular** más deprisa. La 
 - **Omega-3**: pescado y marisco, aceite de oliva, frutos secos y semillas de lino.
 - **Menos grasas saturadas** (embutidos, bollería, mantequilla, quesos muy grasos) si te han dicho que tienes el colesterol alto.
 
-Si con la fibra notas **gases o hinchazón**, súbela **poco a poco** y con agua. Si te pasa con algo concreto (legumbres, cebolla, algunas frutas), puede que te sienten mejor en raciones pequeñas.
+Si con la fibra notas **gases o hinchazón**, súbela **poco a poco** y con agua (te lo contamos en [fibermaxxing: cómo sumar fibra sin hincharte](/blog/fibermaxxing/)). Si te pasa con algo concreto (legumbres, cebolla, algunas frutas), puede que te sienten mejor en raciones pequeñas.
 
 ## 4. Los sofocos: lo que dice la ciencia
 

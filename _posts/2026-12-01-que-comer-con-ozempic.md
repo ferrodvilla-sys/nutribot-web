@@ -73,7 +73,7 @@ Las comidas grandes y muy grasas suelen sentar peor: con estos medicamentos el e
 El estreñimiento también es frecuente. Lo que suele ayudar:
 
 - **Bebe agua a lo largo del día.** Además, si tienes vómitos o diarrea, perder líquidos puede ser peligroso: el prospecto avisa del riesgo de deshidratación.
-- **Sube la fibra poco a poco**: fruta, verdura, legumbres, pan y cereales integrales, ciruelas pasas. Si la subes de golpe, puede dar gases.
+- **Sube la fibra poco a poco**: fruta, verdura, legumbres, pan y cereales integrales, ciruelas pasas. Si la subes de golpe, puede dar gases (aquí te contamos [cómo sumar fibra sin hincharte](/blog/fibermaxxing/)).
 - **Muévete** cada día.
 
 ## 4. Fuerza, no solo caminar
