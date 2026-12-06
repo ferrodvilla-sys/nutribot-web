@@ -5,7 +5,7 @@ description: "La mayor parte de la sal que tomamos no sale del salero, sino de a
 image: /assets/img/posts/nombres-del-azucar.jpg
 tema: Etiquetas
 etiquetas: [etiquetas]
-keywords: [sal escondida, alimentos con mucha sal, alimentos ricos en sal, cuánta sal al día, sal y tensión, dieta baja en sal, sodio y sal etiqueta, cómo calcular la sal, alimentos con sodio, comer con poca sal]
+keywords: [sal escondida, gulas sal, alimentos con mucha sal, alimentos ricos en sal, cuánta sal al día, sal y tensión, dieta baja en sal, sodio y sal etiqueta, cómo calcular la sal, alimentos con sodio, comer con poca sal]
 preguntas:
   - p: "¿Cuánta sal se puede tomar al día?"
     r: "La Organización Mundial de la Salud recomienda a los adultos menos de 5 g de sal al día, más o menos una cucharadita. La mayoría de la gente toma bastante más."
@@ -37,7 +37,9 @@ Estos son los alimentos que más sal suelen sumar en el día, no porque uno solo
 - **Conservas, aceitunas y encurtidos.**
 - **Platos preparados y pizzas.**
 - **Aperitivos**: patatas fritas de bolsa, frutos secos salados, galletitas saladas.
-- Y algunos que no parecen salados: **cereales de desayuno** o **galletas**.
+- Y algunos que no parecen salados: las **gulas**, los **cereales de desayuno** o las **galletas**.
+
+Un ejemplo que sorprende a mucha gente: las **gulas**. Parecen solo pescado con ajo y aceite, pero suelen llevar bastante sal. Mira la etiqueta: un paquete pequeño puede sumarte una buena parte de la sal de todo el día.
 
 ## Cómo verla en la etiqueta
 
