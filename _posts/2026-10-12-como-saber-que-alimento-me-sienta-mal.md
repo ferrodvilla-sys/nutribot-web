@@ -34,6 +34,8 @@ fuentes:
 
 Este método no sirve para diagnosticar, pero sí para llegar a tu médico o dietista-nutricionista con **datos** en lugar de impresiones.
 
+Si sientes que ya todo te sienta mal y comes con miedo, empieza por aquí: [siento que todo me sienta mal](/blog/siento-que-todo-me-sienta-mal/).
+
 ## Paso 1: apunta durante 3 o 4 semanas
 
 Cada día, de forma rápida:
