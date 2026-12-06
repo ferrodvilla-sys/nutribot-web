@@ -23,7 +23,7 @@ fuentes:
 
 Al principio piensas que todo te sienta mal. ¿Será el pan? ¿La leche? ¿La fruta? Te vas quitando cosas «por si acaso» y acabas **comiendo con miedo**.
 
-**En resumen:** cuando no sabes, todo preocupa. Cuando sabes, comes tranquilo. Apuntar unas semanas **qué comes y cómo te sientes** te ayuda a ver qué coincide con tus molestias y, muchas veces, a descubrir que **lo que temías no era el problema**. Saber lo que comes da tranquilidad.
+**En resumen:** cuando no sabes, todo preocupa. Cuando sabes, comes tranquilo. Apuntar unas semanas **qué comes y cómo te sientes** te ayuda a ver qué coincide con tus molestias y, muchas veces, a descubrir que **lo que temías no era el problema**. Saber lo que comes da tranquilidad, y al comer más tranquilo, a muchas personas la comida les sienta incluso mejor.
 
 ## Por qué parece que todo te sienta mal
 
@@ -54,6 +54,12 @@ Los expertos recomiendan que los cambios grandes de dieta, como quitar grupos en
 4. **Prueba con calma**: si sospechas de algo, quítalo unos días, vuelve a tomarlo y compara.
 
 Puedes ver cómo se hace paso a paso en este ejemplo: [«Creía que era el pan»](/blog/creia-que-era-el-pan/).
+
+## Comer tranquilo también sienta mejor
+
+La tripa y la cabeza están muy conectadas. El estrés y la preocupación pueden hacer que notes más las molestias digestivas. Por eso a mucha gente le pasa algo curioso: cuando **pierde el miedo a comer** y come más tranquila, **la comida le empieza a sentar incluso mejor**.
+
+No es magia: es salir del círculo de «me preocupa → lo noto más → me preocupa más». Saber qué te sienta bien de verdad ayuda a romperlo.
 
 ## Cómo te ayuda Nutribot
 
