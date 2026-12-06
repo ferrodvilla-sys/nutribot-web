@@ -35,6 +35,9 @@ Con la menopausia bajan los estrógenos y el cuerpo cambia: se pierde **hueso** 
 
 **En resumen:** en la menopausia cuentan sobre todo el **calcio y la vitamina D** (huesos), la **proteína** (músculo), la **fibra** y el **omega-3** (corazón y cintura), dentro de una dieta tipo **mediterránea**, con **ejercicio de fuerza** y **sin tabaco ni alcohol**. Sobre los **sofocos**, la ciencia es clara: **ningún alimento ni suplemento ha demostrado quitarlos**. Lo que sí puedes hacer es mirar si en tu caso algo coincide con ellos.
 
+
+{% include video-caso.html slug="reel-menopausia" texto="¿Sabes cuánto calcio llevas hoy? Así te ayuda Nutribot en la menopausia." %}
+
 ## 1. Calcio y vitamina D: los huesos
 
 Tras la menopausia el hueso se pierde más rápido. La Autoridad Europea de Seguridad Alimentaria (EFSA) fija **950 mg de calcio al día** para los adultos.
