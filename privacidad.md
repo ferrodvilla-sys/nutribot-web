@@ -9,7 +9,7 @@ permalink: /privacidad/
 # Política de privacidad de Nutribot
 
 
-Última actualización: 5 de diciembre de 2026.
+Última actualización: 7 de diciembre de 2026.
 
 ## 1. Responsable
 
@@ -49,8 +49,8 @@ Contacto: nutribotappl@gmail.com
 - **Ejecución del contrato:** cuenta, perfil, historial, informes y suscripción.
 - **Consentimiento explícito (art. 9.2.a RGPD):** datos de salud (bienestar, síntomas, pruebas guiadas, alergias e intolerancias). Lo das en la app antes de usarlos y puedes retirarlo cuando quieras en Cuenta → Preferencias → «Retirar consentimiento de datos de salud». Al retirarlo se borran esos datos.
 - **Consentimiento explícito (art. 9.2.a RGPD):** «Ayuda a mejorar las pistas para todos», aparte del anterior y opcional. Se quita al retirarlo o al retirar el de datos de salud.
-- **Consentimiento:** los avisos de novedades, los correos de consejos y novedades y las fotos que envías con «Ayúdanos a añadirlo». Puedes retirarlo cuando quieras.
-- **Interés legítimo:** los correos sobre tu cuenta (bienvenida, recordatorio y aviso de fin de prueba), para ayudarte a usar la app y avisarte antes de que cambie lo que incluye; puedes darte de baja con un clic. El identificador del dispositivo, para evitar abusos de la prueba gratuita, y el recuento anónimo de uso y los códigos de productos no encontrados y los avisos de cartas mal leídas que envías, para mejorar la app. Los tres pasos sin identificar de Firebase Analytics (solo Android), para medir si nuestros anuncios llegan a quien la app le resulta útil.
+- **Consentimiento:** la medición anónima de Firebase Analytics (solo Android, solo si respondes «Sí» a «¿Nos ayudas a mejorar?»), los avisos de novedades, los correos de consejos y novedades y las fotos que envías con «Ayúdanos a añadirlo». Puedes retirarlo cuando quieras.
+- **Interés legítimo:** los correos sobre tu cuenta (bienvenida, recordatorio y aviso de fin de prueba), para ayudarte a usar la app y avisarte antes de que cambie lo que incluye; puedes darte de baja con un clic. El identificador del dispositivo, para evitar abusos de la prueba gratuita, y el recuento anónimo de uso y los códigos de productos no encontrados y los avisos de cartas mal leídas que envías, para mejorar la app.
 
 ## 4. Con quién se comparten (encargados del tratamiento)
 
@@ -65,7 +65,7 @@ No vendemos tus datos ni los usamos para enseñarte publicidad. Solo los tratan 
 - **Apple** (solo si eliges entrar con Apple en iPhone: comprueba que la cuenta es tuya; puedes usar el correo de reenvío de Apple).
 - **Resend** (envío de correos: códigos, respuestas a tus sugerencias, correos sobre tu cuenta y, si los pides, consejos y novedades).
 - **El reconocimiento de voz de tu teléfono** (Google en Android, Apple en iPhone), solo si usas el micrófono: convierte tu voz en texto.
-- **Google Firebase Analytics** (solo en Android): la app avisa a Google, sin tu nombre ni tu correo, de tres pasos: que has escaneado un producto, la primera vez que usas algo de Premium y si vuelves otro día en tu primera semana. Nunca se envía qué producto, qué comes ni nada de tu salud. Funciona en el modo de consentimiento denegado de Google: no usa el identificador de publicidad del móvil ni guarda identificadores de analítica. Sirve para medir si nuestros anuncios en Google llegan a personas a las que la app les resulta útil.
+- **Google Firebase Analytics** (solo en Android y solo si dices que sí): la app te pregunta una vez «¿Nos ayudas a mejorar?». Si respondes «Sí», avisa a Google, sin tu nombre ni tu correo, de tres pasos: que has escaneado un producto, la primera vez que usas algo de Premium y si vuelves otro día en tu primera semana. Nunca se envía qué producto, qué comes ni nada de tu salud, y nunca se usa para anuncios personalizados ni el identificador de publicidad del móvil. Sirve para medir si nuestros anuncios en Google llegan a personas a las que la app les resulta útil. Si respondes «No» (o no respondes), no se activa. Puedes cambiarlo cuando quieras en «Tú» › Preferencias y avisos › «Medición anónima».
 - **Expo, Google Firebase Cloud Messaging y Apple Push Notification service** (solo si aceptas los avisos de novedades: hacen llegar el aviso a tu móvil).
 - **Anthropic** (herramienta de inteligencia artificial). En la app, solo si haces una foto con IA a una carta, a la etiqueta de un producto o a tu plato: la foto se envía para leerla y se borra al momento; no se guarda ni se usa para entrenar a la IA, y no se envía tu email ni tu nombre. Se guarda solo el recuento de fotos (para el límite) y, en el caso de la etiqueta, el producto leído para que salga a la próxima. Fuera de la app la usamos para revisar los avisos marcados, las fotos de productos, las cartas mal leídas que nos envías, las búsquedas sin resultado y, solo si lo has activado, los datos agrupados de «Ayuda a mejorar las pistas para todos». La IA no habla contigo ni te da consejos de salud: los avisos de alergias e intolerancias los calcula siempre la app con sus reglas.
 - **Open Food Facts:** al escanear o buscar, la app consulta su base de datos con el código de barras o el texto buscado. No se envían tus datos de cuenta ni de salud. Si usas «Ayúdanos a añadirlo», las fotos y el nombre y la marca del producto se publican en Open Food Facts con su licencia libre, para que cualquiera pueda usarlos; desde Nutribot no podemos borrarlos después, pero puedes pedirlo a Open Food Facts.

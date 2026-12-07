@@ -25,6 +25,8 @@ Al principio piensas que todo te sienta mal. ¿Será el pan? ¿La leche? ¿La fr
 
 **En resumen:** cuando no sabes, todo preocupa. Cuando sabes, comes tranquilo. Apuntar unas semanas **qué comes y cómo te sientes** te ayuda a ver qué coincide con tus molestias y, muchas veces, a descubrir que **lo que temías no era el problema**. Saber lo que comes da tranquilidad, y al comer más tranquilo, a muchas personas la comida les sienta incluso mejor.
 
+{% include video-caso.html slug="reel-miedo-a-comer" texto="Al principio piensas que todo te sienta mal. Con tus datos, a veces no era lo que pensabas." %}
+
 ## Por qué parece que todo te sienta mal
 
 Cuando la tripa se queja a menudo, la cabeza busca un culpable, y lo más fácil es pensar en lo último que comiste. Pero en cómo te sientes influyen muchas cosas a la vez:
