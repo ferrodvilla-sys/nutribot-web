@@ -73,7 +73,7 @@ Una ración normal de sardinas son **4 o 5** (200-250 g); de gambas, **unas 12**
 | Castaña asada | 10 g | 20 |
 | Polvorón | 30 g | 160 |
 
-**Ojo con lo que parece poco:** un puñado de frutos secos o un polvorón tienen tantas calorías como una pieza de fruta grande y un yogur juntos. No es malo comerlos, solo conviene saber cuánto suman.
+**Ojo con lo que parece poco:** un puñado de frutos secos o un polvorón tienen tantas calorías como una pieza de fruta grande y un yogur juntos. No es malo comerlos, solo conviene saber cuánto suman. Para estas fiestas, aquí tienes cómo [disfrutar de la Navidad con la tripa sensible](/blog/navidad-con-la-tripa-sensible/).
 
 ## Trucos para calcular sin báscula
 
