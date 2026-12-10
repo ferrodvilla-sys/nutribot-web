@@ -16,10 +16,10 @@ preguntas:
     r: "Suele ser la suma de varias cosas: comidas muy largas y abundantes, mucha grasa, comer deprisa hablando, bebidas con gas y alcohol, y alimentos que fermentan en la tripa, como el ajo y la cebolla de las salsas, las legumbres o el trigo de los dulces."
   - p: "¿Qué hago al día siguiente de una comida copiosa?"
     r: "Vuelve a tu rutina: desayuna ligero, bebe agua, sal a caminar y haz comidas sencillas, con verdura, algo de proteína y poca grasa. No hace falta ayunar ni hacer «detox»."
-  - p: "¿El turrón y los polvorones dan gases?"
+  - p: "¿Por qué el turrón y los polvorones me sientan pesados?"
     r: "Pueden darlos en cantidad: los polvorones y mantecados llevan harina de trigo y mucha grasa, y el turrón lleva almendra y azúcar. En porciones pequeñas suelen sentar bien; el problema suele ser picar de la bandeja toda la tarde."
   - p: "¿Es bueno un chupito o una infusión para bajar la comida?"
-    r: "El alcohol no ayuda a hacer la digestión y puede empeorar el ardor. Una infusión templada (menta, manzanilla o jengibre) y un paseo suelen sentar mejor."
+    r: "A mucha gente el alcohol le sienta peor, sobre todo si tiene ardor. Una infusión templada (menta, manzanilla o jengibre) y un paseo suelen sentar mejor."
 fuentes:
   - nombre: "NHS: indigestión, qué puedes hacer tú (en inglés)"
     url: https://www.nhs.uk/conditions/indigestion/
@@ -36,11 +36,11 @@ En Navidad no comemos peor un día: comemos **más, más tarde, más rato y con 
 ## Lo que más suele sentar mal en estas fechas
 
 - **El tamaño, más que el plato.** Entrantes, primero, segundo, postre y dulces: el estómago se llena demasiado y la digestión se alarga.
-- **La grasa:** embutidos, quesos, fritos, salsas y cordero. La grasa hace la digestión más lenta y favorece el **ardor**.
+- **La grasa:** embutidos, quesos, fritos, salsas y cordero. A mucha gente la grasa le hace la digestión más pesada y le da **ardor**.
 - **Las bebidas con gas:** cava, refrescos y cerveza meten aire en la tripa.
-- **El alcohol:** irrita el estómago y empeora el ardor, sobre todo si cenas tarde.
+- **El alcohol:** a mucha gente le sienta peor, sobre todo si tiene ardor o cena tarde.
 - **Comer deprisa y hablando:** tragas más aire y comes más antes de notar que estás lleno.
-- **Lo que fermenta en la tripa** (los FODMAP): el **ajo y la cebolla** de salsas y rellenos, las **legumbres**, el **trigo** de panes y polvorones, y algunas frutas como la **manzana o la pera**. A mucha gente con la tripa sensible le hinchan aunque sean comida «sana». Más en [qué son los FODMAP](/blog/que-son-los-fodmap/) y [el ajo produce gases](/blog/el-ajo-produce-gases/).
+- **Lo que fermenta en la tripa** (los FODMAP): el **ajo y la cebolla** de salsas y rellenos, las **legumbres**, el **trigo** de panes y polvorones, y algunas frutas como la **manzana o la pera**. A mucha gente con la tripa sensible le sientan peor aunque sean comida «sana». Más en [qué son los FODMAP](/blog/que-son-los-fodmap/) y en el artículo sobre [el ajo](/blog/el-ajo-produce-gases/).
 
 ## Cómo comer en la cena de Navidad sin pasarlo mal
 
@@ -51,7 +51,7 @@ En Navidad no comemos peor un día: comemos **más, más tarde, más rato y con 
 5. **Come despacio.** Deja los cubiertos entre bocado y bocado y charla con la boca vacía.
 6. **Agua sin gas en la mesa**, y alterna una copa con un vaso de agua. Si brindas con cava, que sea **una copa**, no la botella.
 7. **Los dulces, en plato, no en bandeja.** Pon en tu plato **un trozo de turrón y un polvorón**, y aparta la bandeja. Picar toda la sobremesa es lo que más suma.
-8. **Paseo después.** Caminar 15 o 20 minutos ayuda a la digestión. Tumbarte en el sofá justo después, no.
+8. **Paseo después.** Caminar 15 o 20 minutos después suele sentar bien. Tumbarte en el sofá justo después, no.
 9. **Deja 2 o 3 horas entre la cena y la cama**, sobre todo si tienes ardor.
 
 ## El día siguiente: vuelve a lo normal
@@ -72,6 +72,6 @@ Si al día siguiente sigues hinchado, aquí tienes un [menú de un día para la 
 
 ## Con Nutribot: llega a las fiestas sabiendo qué te sienta mal
 
-Con Nutribot apuntas lo que comes **hablando** («dos polvorones y una copa de cava») y en **¿Qué tal?** cómo te encuentras después. Con los días, **Patrones** te dice si algo coincide con la hinchazón, para que en la próxima comida sepas qué elegir. Son pistas para comentar con tu médico, no diagnósticos.
+Con Nutribot apuntas lo que comes **hablando** («dos polvorones y una copa de cava») y en **¿Qué tal?** cómo te encuentras después. Con los días, **Patrones** te dice si algo coincide con la hinchazón, para que en la próxima comida sepas qué elegir. Son pistas para comentar con tu médico.
 
 Y si comes fuera, en **Fuera** le haces una foto a la carta y te dice qué platos te pueden sentar mejor.
