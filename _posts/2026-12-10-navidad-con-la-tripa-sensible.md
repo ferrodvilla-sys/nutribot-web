@@ -60,7 +60,7 @@ Cada marca es distinta, así que **la etiqueta manda**. Estos son los puntos que
 3. **Las salsas, aparte.** Muchas llevan ajo, cebolla, nata o mantequilla: pídelas en un cuenco y moja poco.
 4. **Come despacio.** Deja los cubiertos entre bocado y bocado. La sobremesa es larga: no hay prisa.
 5. **Agua sin gas en la mesa**, y alterna cada copa con un vaso de agua. Si brindas con cava, que sea una copa.
-6. **Los dulces, en plato y no en bandeja.** Pon en tu plato un trozo de turrón y un polvorón, y aparta la bandeja: picar toda la tarde es lo que más suma.
+6. **Los dulces, en plato y no en bandeja.** Pon en tu plato un trozo de turrón y un polvorón, y aparta la bandeja: picar toda la tarde es lo que más suma (un polvorón ya son unas 160 kcal; mira [cuánto pesa una ración](/blog/cuanto-pesa-una-racion/)).
 7. **Un paseo después**, aunque sea de 15 minutos, y deja **2 o 3 horas entre la cena y la cama**.
 8. **Lo que ya sabes que te sienta peor, solo una probadita.**
 
