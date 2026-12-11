@@ -76,7 +76,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
       <span class="ayuda-tag">La herramienta principal</span>
       <h3>La app Nutribot</h3>
       <ul class="ayuda-pasos">
-        <li><span>🛒</span><div><strong>Compro:</strong> escanea y, si dudas, «¿Cuál elijo?». <span class="ciclo-badge free">Escáner gratis siempre</span></div></li>
+        <li><span>🛒</span><div><strong>Compro:</strong> tu lista de la compra con la voz, escanea y, si dudas, «¿Cuál elijo?». <span class="ciclo-badge free">Escáner gratis siempre</span></div></li>
         <li><span>🍳</span><div><strong>Cocino:</strong> compara platos, haz una foto a tu plato o usa tus recetas.</div></li>
         <li><span>🍽</span><div><strong>Fuera:</strong> foto o QR de la carta y te dice qué pedir.</div></li>
         <li><span>😊</span><div><strong>¿Qué tal?:</strong> cuéntale cómo te sentó y descubre tus pistas, tu semana e informes.</div></li>
@@ -220,6 +220,16 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
 
   <div class="feature">
     <div class="feature-text">
+      <span class="badge">{% include icon.html name="compare" %}Antes de ir al súper</span>
+      <h3>Tu lista de la compra, dicha de corrido</h3>
+      <p>Toca el micro y di lo que falta («leche, pan, tomates, yogures…»): se apunta solo, ordenado por zonas del súper y con el color de cada producto según lo que cuidas. Compártela con tu familia con un código y lo que uno apunta lo ven todos, o envíala por WhatsApp. En la tienda, escanea lo que coges: se tacha solo y «Mi carro» te dice qué te falta y qué te sobra. También puedes ponerla en la pantalla de inicio con el widget.</p>
+      <p><a href="https://youtube.com/shorts/mox48nXFEe0" rel="noopener">Míralo en 20 segundos</a></p>
+    </div>
+    {% include screenshot.html file="lista-compra.jpg" alt="Lista de la compra en Nutribot, ordenada por zonas del súper y con el color de cada producto" %}
+  </div>
+
+  <div class="feature">
+    <div class="feature-text">
       <span class="badge">{% include icon.html name="share" %}Para compartir</span>
       <h3>Tu ficha de alergias, lista para enseñar</h3>
       <p>Enséñala en un restaurante o mándasela a un familiar: todo lo que no puedes tomar, en una pantalla clara.</p>
@@ -259,6 +269,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
         <li>{% include icon.html name="check" %}Saciedad de cada alimento, comida y semana</li>
         <li>{% include icon.html name="check" %}Apunta escribiendo lo que has comido, y comidas guardadas</li>
         <li>{% include icon.html name="check" %}Foto de la carta del restaurante, plato a plato</li>
+        <li>{% include icon.html name="check" %}Lista de la compra con voz, compartida con tu familia</li>
         <li>{% include icon.html name="check" %}Escáner con avisos de alergias, intolerancias y tu propia lista</li>
         <li>{% include icon.html name="check" %}Mejores opciones para ti en cada producto</li>
         <li>{% include icon.html name="check" %}Comparador de productos</li>
@@ -292,6 +303,10 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
   <details>
     <summary>¿Me ayuda a elegir en un restaurante?</summary>
     <p>Sí. Haz una foto a la carta o elígela de tu galería: Nutribot la lee con inteligencia artificial (o lee el QR de la mesa) y marca cada plato con un color, por tus alergias o por tu objetivo, con estrellas, calorías aproximadas y un menú para hoy. Si un plato no está en la carta, escríbelo como lo dirías (por ejemplo, "lubina a la plancha con ensalada") y Nutribot lo separa en ingredientes. Todo sale del nombre del plato, no de la receta de la cocina, así que pregunta siempre a quien te atiende.</p>
+  </details>
+  <details>
+    <summary>¿Puedo compartir la lista de la compra con mi familia?</summary>
+    <p>Sí. En «Mi lista de la compra», toca «Invitar» y manda el código a quien quieras (hasta 8 personas). Lo que uno apunta o tacha lo ven todos al momento, y cada uno ve los colores según su propio perfil: nadie ve tus alergias ni lo que cuidas. La lista compartida es de Nutribot Premium para cada persona que entra.</p>
   </details>
   <details>
     <summary>¿Nutribot diagnostica intolerancias?</summary>
