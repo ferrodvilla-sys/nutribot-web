@@ -77,4 +77,6 @@ Si tienes **poco apetito**, por la edad o por algún tratamiento, aquí la prote
 
 Con **Nutribot** ves **cuánta proteína y fibra llevas hoy** en tu día, con ideas que **encajan con tu perfil** (alergias, FODMAP, lactosa…). Al escanear un producto «proteico», te dice si **de verdad te conviene** o si lleva algo que te sienta peor. Y si apuntas **cómo te sientes**, ves qué te sienta bien a ti.
 
+Nutribot está en **Android y en iPhone**.
+
 No necesitas usarla todos los días: cada vez que la usas, aprendes más de lo que te sienta bien.
