@@ -11,17 +11,35 @@ sitemap: false
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#516645">
   <title>Abrir Nutribot</title>
-  {% comment %}Los correos a usuarios enlazan aquí: lleva a Google Play, que enseña «Abrir» si ya tienes la app. Se cuenta en GoatCounter como /app/.{% endcomment %}
-  <meta http-equiv="refresh" content="1; url={{ site.play_store_url }}">
+  {% comment %}Los correos a usuarios y el QR de la web enlazan aquí. Lleva a la tienda de cada móvil:
+  App Store en iPhone/iPad, Google Play en el resto (Play enseña «Abrir» si ya tienes la app).
+  Si llega con ?utm_..., se pasa a Google Play como «referrer». Se cuenta en GoatCounter como /app/.{% endcomment %}
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
   <main style="max-width:480px;margin:15vh auto;padding:0 16px;text-align:center">
     <img src="{{ '/assets/img/logo.svg' | relative_url }}" width="64" height="64" alt="">
     <h1>Abriendo Nutribot…</h1>
-    <p>Si no se abre sola, <a href="{{ site.play_store_url }}">toca aquí para ir a Google Play</a>. Si ya tienes la app, verás el botón «Abrir».</p>
+    <p>Si no se abre sola, elige tu móvil:</p>
+    <p><a class="btn" id="go-play" href="{{ site.play_store_url }}">Android: Google Play</a></p>
+    <p><a class="btn" id="go-apple" href="{{ site.app_store_url }}">iPhone: App Store</a></p>
+    <p>Si ya tienes la app, verás el botón «Abrir».</p>
   </main>
   {% if site.goatcounter and jekyll.environment == "production" %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{% endif %}
-  <script>setTimeout(function () { location.replace({{ site.play_store_url | jsonify }}); }, 600);</script>
+  <script>
+    (function () {
+      var play = {{ site.play_store_url | jsonify }}, apple = {{ site.app_store_url | jsonify }};
+      var q = new URLSearchParams(location.search), keep = [];
+      ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) {
+        var v = q.get(k);
+        if (v && /^[A-Za-z0-9_.-]{1,40}$/.test(v)) keep.push(k + '=' + v);
+      });
+      if (keep.length) play += '&referrer=' + encodeURIComponent(keep.join('&'));
+      document.getElementById('go-play').href = play;
+      var ua = navigator.userAgent || '';
+      var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      setTimeout(function () { location.replace(ios ? apple : play); }, 600);
+    })();
+  </script>
 </body>
 </html>

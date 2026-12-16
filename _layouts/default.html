@@ -46,13 +46,37 @@
       });
     })();
   </script>
+  {% comment %}Nutribot está en Android e iPhone. En un iPhone/iPad, los botones de Google Play llevan al App Store
+  (y dicen «App Store»); en Android se queda Google Play. Los botones dobles (.btn-appstore) solo se ven en ordenador.
+  El pie y las Dudas no se tocan: ahí salen las dos tiendas.{% endcomment %}
+  <script>
+    (function () {
+      var ua = navigator.userAgent || '';
+      var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      var android = /Android/.test(ua);
+      if (!ios && !android) return;
+      document.querySelectorAll('.btn-appstore').forEach(function (b) { b.remove(); });
+      if (!ios) return;
+      var store = {{ site.app_store_url | jsonify }};
+      {% capture apple_icon %}{% include icon.html name="apple" %}{% endcapture %}var appleIcon = {{ apple_icon | strip | jsonify }};
+      document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function (a) {
+        if (a.closest('footer, .faq')) return;
+        a.href = store;
+        var icon = a.querySelector('svg');
+        if (icon) icon.outerHTML = appleIcon;
+        var w = document.createTreeWalker(a, NodeFilter.SHOW_TEXT), n;
+        while ((n = w.nextNode())) n.nodeValue = n.nodeValue.replace('Google Play', 'el App Store').replace('en el el App Store', 'en el App Store');
+      });
+    })();
+  </script>
   {% if site.goatcounter and jekyll.environment == "production" %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-  {% comment %}Cuenta los clics hacia Google Play como evento "clic-google-play <página>" (en GoatCounter, filtrar por "clic").{% endcomment %}
+  {% comment %}Cuenta los clics hacia las tiendas: "clic-google-play <página>" o "clic-app-store <página>" (en GoatCounter, filtrar por "clic").{% endcomment %}
   <script>
     document.addEventListener('click', function (e) {
-      var a = e.target.closest && e.target.closest('a[href*="play.google.com"]');
+      var a = e.target.closest && e.target.closest('a[href*="play.google.com"], a[href*="apps.apple.com"]');
       if (!a || !window.goatcounter || !window.goatcounter.count) return;
-      window.goatcounter.count({ path: 'clic-google-play ' + location.pathname, title: 'Clic en Google Play', event: true });
+      var apple = a.href.indexOf('apps.apple.com') !== -1;
+      window.goatcounter.count({ path: (apple ? 'clic-app-store ' : 'clic-google-play ') + location.pathname, title: apple ? 'Clic en App Store' : 'Clic en Google Play', event: true });
     });
   </script>{% endif %}
 </body>

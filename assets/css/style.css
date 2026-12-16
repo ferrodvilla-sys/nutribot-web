@@ -82,6 +82,9 @@ svg.fill { fill: currentColor; stroke: none; }
 .btn-ghost:hover { background: var(--card); border-color: var(--primary); color: var(--primary); }
 .btn-light { background: #fff; color: var(--primary-dark); border-color: #fff; box-shadow: 0 10px 30px -10px rgba(0,0,0,.4); }
 .btn-light:hover { background: #f6f1ea; border-color: #f6f1ea; color: var(--primary-dark); }
+/* Botón del App Store junto al de Google Play (en móvil, un script deja solo el que toca). */
+.btn + .btn-appstore { margin-top: 10px; }
+.hero-actions .btn + .btn-appstore { margin: 0; }
 @media (prefers-color-scheme: dark) {
   .btn { color: #131511; }
   .btn-ghost { color: var(--heading); }

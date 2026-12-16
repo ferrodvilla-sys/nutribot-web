@@ -11,12 +11,13 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
       <p class="subtitle">Lo sano no le sienta igual a todo el mundo. Lo que te va bien a ti se descubre con un ciclo sencillo: <strong>eliges, apuntas, notas cómo te sienta y descubres</strong>. Nutribot te da las herramientas para hacerlo, empezando por su app.</p>
       <div class="hero-actions">
         <a class="btn btn-lg" href="{{ site.play_store_url }}">{% include icon.html name="play" %}Descargar en Google Play</a>
+        <a class="btn btn-ghost btn-lg btn-appstore" href="{{ site.app_store_url }}">{% include icon.html name="apple" %}Descargar en el App Store</a>
         <a class="btn btn-ghost btn-lg" href="#ciclo">Ver la idea</a>
       </div>
       {% include qr-play.html %}
       <ul class="hero-trust">
         <li>{% include icon.html name="check" %}Pistas, no diagnósticos</li>
-        <li>{% include icon.html name="check" %}Android · Sin tarjeta</li>
+        <li>{% include icon.html name="check" %}Android e iPhone · Sin tarjeta</li>
         <li>{% include icon.html name="check" %}Escáner gratis para siempre</li>
       </ul>
     </div>
@@ -83,6 +84,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
       </ul>
       <p class="ayuda-free">Todo gratis durante 7 días, sin tarjeta. El escáner, gratis para siempre.</p>
       <a class="btn btn-lg" href="{{ site.play_store_url }}">{% include icon.html name="play" %}Descargar en Google Play</a>
+      <a class="btn btn-ghost btn-lg btn-appstore" href="{{ site.app_store_url }}">{% include icon.html name="apple" %}Descargar en el App Store</a>
     </div>
     <div class="ayuda-otras">
       <h3>Otras herramientas</h3>
@@ -314,7 +316,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
   </details>
   <details>
     <summary>¿Es gratis?</summary>
-    <p>Puedes empezar gratis, sin meter tarjeta y con todas las funciones. Si más adelante quieres seguir con todo, dentro de la app ves las opciones antes de pagar nada, y cancelas cuando quieras desde Google Play. El escáner con avisos de alergias es gratis siempre.</p>
+    <p>Puedes empezar gratis, sin meter tarjeta y con todas las funciones. Si más adelante quieres seguir con todo, dentro de la app ves las opciones antes de pagar nada, y cancelas cuando quieras desde Google Play o el App Store. El escáner con avisos de alergias es gratis siempre.</p>
   </details>
   <details>
     <summary>¿Y si un producto no sale o no tiene ingredientes?</summary>
@@ -330,7 +332,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
   </details>
   <details>
     <summary>¿Está disponible para iPhone?</summary>
-    <p>De momento, en Google Play para Android. Muy pronto también en el App Store para iPhone.</p>
+    <p>Sí. Nutribot ya está en el <a href="{{ site.app_store_url }}">App Store para iPhone</a> y en <a href="{{ site.play_store_url }}">Google Play para Android</a>. Es la misma app, con tu misma cuenta en los dos.</p>
   </details>
 </section>
 
@@ -339,7 +341,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "Nutribot",
-  "operatingSystem": "Android",
+  "operatingSystem": "Android, iOS",
   "applicationCategory": "HealthApplication",
   "description": {{ site.description | jsonify }},
   "url": "{{ site.url }}",
@@ -365,6 +367,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
       <h2>Empieza hoy a entender tu comida</h2>
       <p>Empieza gratis, sin tarjeta y sin compromiso. En unas semanas tendrás tus primeras pistas.</p>
       <a class="btn btn-light btn-lg" href="{{ site.play_store_url }}">{% include icon.html name="play" %}Descargar en Google Play</a>
+      <a class="btn btn-light btn-lg btn-appstore" href="{{ site.app_store_url }}">{% include icon.html name="apple" %}Descargar en el App Store</a>
       {% include qr-play.html %}
     </div>
     <img class="ilus" src="{{ '/assets/img/ilus/restaurante.svg' | relative_url }}" alt="Plato de comida y un teléfono enseñando la ficha de alergias" width="480" height="400" loading="lazy">
