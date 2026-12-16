@@ -25,6 +25,8 @@ En las redes ya no se habla solo de **fibermaxxing**: ahora el **maxxing** junta
 
 **En resumen:** súmate, pero **sin obsesionarte**. La proteína llega de sobra con **comida de siempre**, sin batidos. Y la fibra, **poco a poco** y con agua, para que te siente bien.
 
+{% include video-caso.html slug="reel-maxxing" texto="¿Te has sumado al maxxing? Así lo haces con buen pie." %}
+
 ## Qué es el maxxing de proteína y fibra
 
 La idea es que en cada plato haya **algo de proteína** (huevo, yogur, legumbres, pescado, carne, queso fresco, tofu) y **algo de fibra** (fruta, verdura, legumbres, integrales, frutos secos, semillas).
