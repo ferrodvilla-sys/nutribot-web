@@ -11,12 +11,13 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
       <p class="subtitle">Lo sano no le sienta igual a todo el mundo. Lo que te va bien a ti se descubre con un ciclo sencillo: <strong>eliges, apuntas, notas cómo te sienta y descubres</strong>. Nutribot te da las herramientas para hacerlo, empezando por su app.</p>
       <div class="hero-actions">
         <a class="btn btn-lg" href="{{ site.play_store_url }}">{% include icon.html name="play" %}Descargar en Google Play</a>
+        {% include boton-ios.html clase="btn-lg" texto="Descargar en el App Store" %}
         <a class="btn btn-ghost btn-lg" href="#ciclo">Ver la idea</a>
       </div>
       {% include qr-play.html %}
       <ul class="hero-trust">
         <li>{% include icon.html name="check" %}Pistas, no diagnósticos</li>
-        <li>{% include icon.html name="check" %}Android · Sin tarjeta</li>
+        <li>{% include icon.html name="check" %}Android y iPhone · Sin tarjeta</li>
         <li>{% include icon.html name="check" %}Escáner gratis para siempre</li>
       </ul>
     </div>
@@ -83,6 +84,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
       </ul>
       <p class="ayuda-free">Todo gratis durante 7 días, sin tarjeta. El escáner, gratis para siempre.</p>
       <a class="btn btn-lg" href="{{ site.play_store_url }}">{% include icon.html name="play" %}Descargar en Google Play</a>
+      {% include boton-ios.html clase="btn-lg" texto="Descargar en el App Store" %}
     </div>
     <div class="ayuda-otras">
       <h3>Otras herramientas</h3>
@@ -275,7 +277,8 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
         <li>{% include icon.html name="check" %}Comparador de productos</li>
         <li>{% include icon.html name="check" %}Ficha de alergias compartible</li>
       </ul>
-      <a class="btn btn-block" href="{{ site.play_store_url }}">Descárgala gratis</a>
+      <a class="btn btn-block" href="{{ site.play_store_url }}">{% include icon.html name="play" %}Descárgala gratis en Android</a>
+      {% include boton-ios.html clase="btn-block" texto="Descárgala gratis en iPhone" %}
       {% include qr-play.html %}
     </div>
   </div>
@@ -330,7 +333,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
   </details>
   <details>
     <summary>¿Está disponible para iPhone?</summary>
-    <p>De momento, en Google Play para Android. Muy pronto también en el App Store para iPhone.</p>
+    <p>Sí. Nutribot está en el App Store para iPhone y en Google Play para Android.</p>
   </details>
 </section>
 
@@ -339,7 +342,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "Nutribot",
-  "operatingSystem": "Android",
+  "operatingSystem": "Android, iOS",
   "applicationCategory": "HealthApplication",
   "description": {{ site.description | jsonify }},
   "url": "{{ site.url }}",
@@ -365,6 +368,7 @@ keywords: [diario de comidas y síntomas, gases e hinchazón, qué alimento me s
       <h2>Empieza hoy a entender tu comida</h2>
       <p>Empieza gratis, sin tarjeta y sin compromiso. En unas semanas tendrás tus primeras pistas.</p>
       <a class="btn btn-light btn-lg" href="{{ site.play_store_url }}">{% include icon.html name="play" %}Descargar en Google Play</a>
+      {% include boton-ios.html clase="btn-light btn-lg" texto="Descargar en el App Store" %}
       {% include qr-play.html %}
     </div>
     <img class="ilus" src="{{ '/assets/img/ilus/restaurante.svg' | relative_url }}" alt="Plato de comida y un teléfono enseñando la ficha de alergias" width="480" height="400" loading="lazy">

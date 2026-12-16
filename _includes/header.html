@@ -6,7 +6,7 @@
       <a class="nav-keep" href="{{ '/herramientas/' | relative_url }}">Herramientas</a>
       <a href="{{ '/blog/' | relative_url }}">Blog</a>
       {% comment %}En las herramientas para negocios el botón confunde con descargar el PDF; en el resto dice «Descargar la app».{% endcomment %}
-      {% unless page.sin_boton_app %}<a class="btn btn-sm" href="{{ site.play_store_url }}">Descargar la app</a>{% endunless %}
+      {% unless page.sin_boton_app %}<a class="btn btn-sm" href="{{ '/app/' | relative_url }}">Descargar la app</a>{% endunless %}
     </div>
   </div>
 </nav>

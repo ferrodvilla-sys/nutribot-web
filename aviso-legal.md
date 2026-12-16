@@ -15,7 +15,7 @@ permalink: /aviso-legal/
 
 ## Objeto
 
-Esta web presenta Nutribot, una aplicación para Android que ayuda a leer etiquetas de alimentos y a registrar comidas teniendo en cuenta alergias e intolerancias, y publica artículos informativos relacionados.
+Esta web presenta Nutribot, una aplicación para Android e iPhone que ayuda a leer etiquetas de alimentos y a registrar comidas teniendo en cuenta alergias e intolerancias, y publica artículos informativos relacionados.
 
 ## Carácter informativo
 

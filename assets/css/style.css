@@ -613,3 +613,9 @@ svg.fill { fill: currentColor; stroke: none; }
 /* Botones con relieve, como en la app */
 .btn { box-shadow: 0 2px 0 rgba(43,33,26,.25), 0 10px 22px -10px rgba(43,33,26,.45); }
 .btn:active { transform: translateY(1px); box-shadow: 0 1px 0 rgba(43,33,26,.25); }
+
+/* Botones Google Play + App Store juntos */
+.btn + .btn:not(.btn-block) { margin-left: 10px; }
+.btn-block + .btn-block { margin-top: 10px; }
+.hero-actions .btn + .btn { margin-left: 0; }
+@media (max-width: 520px) { .post-cta .btn + .btn, .cta-copy .btn + .btn { margin-left: 0; margin-top: 10px; } }
