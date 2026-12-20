@@ -1,0 +1,45 @@
+---
+layout: default
+title: "¿Cuánta proteína necesito al día? Calculadora según tu peso"
+description: "Calcula cuántos gramos de proteína necesitas al día según tu peso y tu caso (cuidarte, adelgazar, hacer deporte o más de 65 años), y cómo repartirlos. Gratis y sin registro."
+keywords: [cuánta proteína necesito al día, calculadora de proteínas, proteína por kilo, cuánta proteína para ganar masa muscular, proteína para bajar de peso, cuánta proteína si peso 70 kilos]
+permalink: /calculadoras/proteina/
+image: /assets/img/social.png
+---
+<section class="page calc">
+  <p class="kicker"><a href="{{ '/herramientas/' | relative_url }}">Herramientas</a> · Gratis · Sin registro</p>
+  <h1>¿Cuánta proteína necesito al día?</h1>
+  <p class="lead">Pon tu peso y tu caso y te decimos cuántos gramos de proteína tomar al día y cuánto en cada comida.</p>
+
+  <form class="calc-form" id="calc-form" data-calc="proteina" novalidate>
+    {% include calc-campos.html campos="peso,objetivo_prot" %}
+    <button type="submit" class="btn">Calcular mi proteína</button>
+  </form>
+  <div id="calc-res" class="calc-res" aria-live="polite" hidden></div>
+
+  {% include calc-cta.html campana="calc-proteina" titulo="¿Llegas a tu proteína? Nutribot te lo dice cada día." %}
+
+  <h2>Cuánta proteína según tu peso</h2>
+  <table class="calc-table">
+    <thead><tr><th>Peso</th><th>Cuidarte o adelgazar (1,2 g/kg)</th><th>Deporte o ganar músculo (1,6 g/kg)</th></tr></thead>
+    <tbody>
+      {% for p in (5..10) %}{% assign kg = p | times: 10 %}<tr><td>{{ kg }} kg</td><td>{{ kg | times: 1.2 | round }} g</td><td>{{ kg | times: 1.6 | round }} g</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <h2>De dónde salen estos números</h2>
+  <ul>
+    <li><strong>0,83 g por kilo</strong> es el mínimo que fija la EFSA (Autoridad Europea de Seguridad Alimentaria) para un adulto sano.</li>
+    <li><strong>1,2 g por kilo</strong> es lo que te proponemos para cuidarte o adelgazar: ayuda a quedarte saciado y a no perder músculo cuando comes menos.</li>
+    <li><strong>1,6 g por kilo</strong> si haces deporte o quieres ganar músculo, dentro del tramo que recomiendan las guías de nutrición deportiva.</li>
+    <li><strong>1,4 g por kilo</strong> a partir de los 65 años o con poco apetito: con la edad se pierde músculo con más facilidad.</li>
+  </ul>
+  <p>Si tienes una enfermedad de riñón, consulta antes con tu médico cuánta proteína te conviene.</p>
+
+  <h2>Cómo repartirla</h2>
+  <p>Mejor en todas las comidas que toda en la cena. Unos 20 a 30 g por comida es una buena referencia: un filete de pollo o de pescado, un plato de legumbres, unos huevos o un yogur con queso fresco.</p>
+
+  {% include calc-otras.html %}
+</section>
+<script src="{{ '/assets/js/calculadoras.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

@@ -1,5 +1,37 @@
 # Herramientas de la web (página /herramientas/, portada y menú).
 # grupo: «Para ti» o «Para negocios». precio: «Gratis» o «De pago».
+- titulo: Calcular tu IMC
+  url: /calculadoras/imc/
+  icono: user
+  precio: Gratis
+  grupo: Para ti
+  calculadora: true
+  corto: calculadora de IMC
+  texto: Con tu peso y tu altura, tu índice de masa corporal y tu rango de peso saludable.
+- titulo: ¿Cuántas calorías necesito?
+  url: /calculadoras/calorias/
+  icono: fill
+  precio: Gratis
+  grupo: Para ti
+  calculadora: true
+  corto: calculadora de calorías
+  texto: Las calorías que gastas al día y cuántas comer para mantenerte, adelgazar o ganar músculo.
+- titulo: ¿Cuánta proteína necesito?
+  url: /calculadoras/proteina/
+  icono: leaf
+  precio: Gratis
+  grupo: Para ti
+  calculadora: true
+  corto: calculadora de proteína
+  texto: Los gramos de proteína al día según tu peso y tu caso, y cuánto en cada comida.
+- titulo: Calcular tus macros
+  url: /calculadoras/macros/
+  icono: chart
+  precio: Gratis
+  grupo: Para ti
+  calculadora: true
+  corto: calculadora de macros
+  texto: Calorías, proteína, hidratos y grasas en gramos para adelgazar o ganar músculo.
 - titulo: Comprobador de aditivos E
   url: /aditivos/
   icono: flask

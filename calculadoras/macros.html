@@ -1,0 +1,41 @@
+---
+layout: default
+title: "Calcular macros para adelgazar o ganar músculo: calculadora gratis"
+description: "Calcula tus calorías y tus macros (proteína, hidratos y grasas en gramos) para adelgazar, mantenerte o ganar músculo. Gratis, sin registrarte y sin guardar tus datos."
+keywords: [calcular macros, calculadora de macros, macros para adelgazar, macros para perder grasa, macros para ganar músculo, macros y calorías, déficit calórico y macros]
+permalink: /calculadoras/macros/
+image: /assets/img/social.png
+---
+<section class="page calc">
+  <p class="kicker"><a href="{{ '/herramientas/' | relative_url }}">Herramientas</a> · Gratis · Sin registro</p>
+  <h1>Calcular tus macros para adelgazar o ganar músculo</h1>
+  <p class="lead">Te decimos cuántas calorías comer y cuántos gramos de proteína, hidratos y grasas, según tu objetivo.</p>
+
+  <form class="calc-form" id="calc-form" data-calc="macros" novalidate>
+    {% include calc-campos.html campos="sexo,edad,peso,altura,actividad,objetivo" %}
+    <button type="submit" class="btn">Calcular mis macros</button>
+  </form>
+  <div id="calc-res" class="calc-res" aria-live="polite" hidden></div>
+
+  {% include calc-cta.html campana="calc-macros" titulo="Nutribot te lleva la cuenta de calorías, proteína y fibra sin hacer cuentas." %}
+
+  <h2>Qué son los macros</h2>
+  <p>Los macronutrientes son lo que da calorías a la comida: <strong>proteína</strong> (4 kcal por gramo), <strong>hidratos de carbono</strong> (4 kcal por gramo) y <strong>grasas</strong> (9 kcal por gramo). Contar macros es repartir tus calorías del día entre los tres.</p>
+
+  <h2>Cómo los calculamos</h2>
+  <ol>
+    <li><strong>Calorías:</strong> fórmula de Mifflin-St Jeor por tu actividad (como en la <a href="{{ '/calculadoras/calorias/' | relative_url }}">calculadora de calorías</a>). Para adelgazar, 400 menos; para ganar músculo, 250 más.</li>
+    <li><strong>Proteína:</strong> 1,2 g por kilo para adelgazar o mantenerte y 1,6 g por kilo para ganar músculo.</li>
+    <li><strong>Grasas:</strong> el 30 % de las calorías, dentro de lo que recomiendan la OMS y la EFSA. Mejor de aceite de oliva, frutos secos y pescado azul.</li>
+    <li><strong>Hidratos:</strong> el resto. Mejor de legumbres, cereales integrales, fruta y verdura, que además traen fibra.</li>
+  </ol>
+
+  <h2>Macros para adelgazar o para perder grasa</h2>
+  <p>Lo que más cuenta es el total de calorías. Dentro de eso, ir bien de proteína y de fibra ayuda a quedarte saciado y a no perder músculo. No hace falta quitar los hidratos: basta con elegir mejor cuáles.</p>
+
+  <h2>Macros para ganar músculo</h2>
+  <p>Algo más de calorías, más proteína y entrenamiento de fuerza. Los días que entrenes, sube sobre todo los hidratos: son la gasolina del ejercicio.</p>
+
+  {% include calc-otras.html %}
+</section>
+<script src="{{ '/assets/js/calculadoras.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

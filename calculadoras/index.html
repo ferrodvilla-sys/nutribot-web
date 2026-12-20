@@ -1,0 +1,22 @@
+---
+layout: default
+title: "Calculadoras de nutrición gratis: IMC, calorías, proteína y macros"
+description: "Calculadoras gratis y sin registro: IMC, cuántas calorías necesitas al día, cuánta proteína y tus macros para adelgazar o ganar músculo. No guardamos tus datos."
+permalink: /calculadoras/
+---
+<section class="page herramientas">
+  <p class="kicker"><a href="{{ '/herramientas/' | relative_url }}">Herramientas</a> · Gratis · Sin registro</p>
+  <h1>Calculadoras de nutrición</h1>
+  <p class="lead">Respuestas al momento, sin registrarte. El cálculo se hace en tu navegador: no guardamos ni enviamos tus datos.</p>
+  {% assign calcs = site.data.herramientas | where: "calculadora", true %}
+  <div class="tools-grid">
+    {% for h in calcs %}
+    <a class="tool-card" href="{{ h.url | relative_url }}">
+      <span class="tool-top">{% include icon.html name=h.icono %}<span class="tool-badge">{{ h.precio }}</span></span>
+      <strong>{{ h.titulo }}</strong>
+      <span class="tool-text">{{ h.texto }}</span>
+      <span class="link-arrow">Calcular {% include icon.html name="arrow" %}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>

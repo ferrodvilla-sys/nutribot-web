@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Fuentes y cómo calculamos
-description: De dónde salen las reglas de Nutribot: reglamentos europeos, OMS, EFSA, NOVA y más. Los avisos, con reglas fijas.
+description: "De dónde salen las reglas de Nutribot: reglamentos europeos, OMS, EFSA, NOVA y más. Los avisos, con reglas fijas."
 permalink: /fuentes/
 ---
 
