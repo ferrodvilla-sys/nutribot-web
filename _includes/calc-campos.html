@@ -1,0 +1,23 @@
+{% comment %}Campos comunes. include.campos: lista separada por comas (sexo,edad,peso,altura,actividad,objetivo,objetivo_prot).{% endcomment %}
+{% assign c = include.campos | split: "," %}
+<div class="calc-grid calc-grid-{{ c.size }}">
+  {% if c contains "sexo" %}<fieldset class="calc-field calc-wide"><legend>Sexo</legend>
+    <div class="calc-seg"><label><input type="radio" name="sexo" value="mujer" checked> Mujer</label><label><input type="radio" name="sexo" value="hombre"> Hombre</label></div></fieldset>{% endif %}
+  {% if c contains "edad" %}<label class="calc-field">Edad<span class="calc-in"><input type="number" name="edad" inputmode="numeric" min="18" max="100" placeholder="45" required><i>años</i></span></label>{% endif %}
+  {% if c contains "peso" %}<label class="calc-field">Peso<span class="calc-in"><input type="number" name="peso" inputmode="decimal" min="30" max="250" step="0.1" placeholder="68" required><i>kg</i></span></label>{% endif %}
+  {% if c contains "altura" %}<label class="calc-field">Altura<span class="calc-in"><input type="number" name="altura" inputmode="numeric" min="120" max="230" placeholder="165" required><i>cm</i></span></label>{% endif %}
+  {% if c contains "actividad" %}<label class="calc-field calc-wide">Tu día normal, sin contar el deporte
+    <select name="actividad">
+      <option value="1.2">Sentado casi todo el día</option>
+      <option value="1.375">Camino a diario</option>
+      <option value="1.55">De pie y moviéndome</option>
+      <option value="1.725">Trabajo físico (obra, campo…)</option>
+    </select></label>{% endif %}
+  {% if c contains "objetivo_prot" %}<label class="calc-field calc-wide">Tu caso
+    <select name="objetivo">
+      <option value="1.2">Cuidarme o adelgazar</option>
+      <option value="1.6">Hago deporte o quiero ganar músculo</option>
+      <option value="1.4">Tengo más de 65 años o poco apetito</option>
+    </select></label>{% elsif c contains "objetivo" %}<fieldset class="calc-field calc-wide"><legend>Tu objetivo</legend>
+    <div class="calc-seg calc-seg3"><label><input type="radio" name="objetivo" value="perder" checked> Adelgazar</label><label><input type="radio" name="objetivo" value="mantener"> Mantenerme</label><label><input type="radio" name="objetivo" value="ganar"> Ganar músculo</label></div></fieldset>{% endif %}
+</div>

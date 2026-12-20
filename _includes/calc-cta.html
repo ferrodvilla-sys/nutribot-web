@@ -1,0 +1,12 @@
+{% comment %}
+Llamada a la app al final de cada calculadora. La app NO hace planes de comidas: calcula el mismo
+objetivo (misma fórmula que esta web) y lleva la cuenta de lo que comes. «campana» = utm_campaign en Play.
+{% endcomment %}
+{% capture play %}{{ site.play_store_url }}&referrer=utm_source%3Dnutribot.eu%26utm_medium%3Dweb%26utm_campaign%3D{{ include.campana }}{% endcapture %}
+<aside class="post-cta calc-cta">
+  <p><strong>{{ include.titulo | default: "Nutribot te calcula esto y te lleva la cuenta cada día." }}</strong> Escaneas el producto, o le dices o le haces una foto a lo que comes, y ves al momento cuánto te queda hoy. Con las mismas fórmulas de esta página.</p>
+  <a class="btn" href="{{ play }}">{% include icon.html name="play" %}Descárgala gratis</a>
+  {% include boton-ios.html clase="" texto="En iPhone" %}
+  <p class="cta-small">Empieza gratis, sin tarjeta.</p>
+  {% include qr-play.html %}
+</aside>

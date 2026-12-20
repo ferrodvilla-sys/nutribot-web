@@ -1,0 +1,36 @@
+---
+layout: default
+title: "¿Cuántas calorías necesito al día? Calculadora de calorías diarias"
+description: "Calcula cuántas calorías necesitas al día para mantener tu peso, adelgazar o ganar músculo, según tu edad, peso, altura y actividad. Gratis, sin registrarte y sin guardar tus datos."
+keywords: [cuántas calorías necesito al día, calcular calorías diarias, calculadora de calorías, calorías de mantenimiento, déficit calórico, calorías para bajar de peso, calorías basales, Mifflin-St Jeor]
+permalink: /calculadoras/calorias/
+image: /assets/img/social.png
+---
+<section class="page calc">
+  <p class="kicker"><a href="{{ '/herramientas/' | relative_url }}">Herramientas</a> · Gratis · Sin registro</p>
+  <h1>¿Cuántas calorías necesito al día?</h1>
+  <p class="lead">Con tu edad, peso, altura y cómo es tu día, te decimos cuántas calorías gastas y cuántas comer para mantenerte, adelgazar o ganar músculo.</p>
+
+  <form class="calc-form" id="calc-form" data-calc="calorias" novalidate>
+    {% include calc-campos.html campos="sexo,edad,peso,altura,actividad" %}
+    <button type="submit" class="btn">Calcular mis calorías</button>
+  </form>
+  <div id="calc-res" class="calc-res" aria-live="polite" hidden></div>
+
+  {% include calc-cta.html campana="calc-calorias" %}
+
+  <h2>Cómo lo calculamos</h2>
+  <p>Usamos la fórmula de <strong>Mifflin-St Jeor</strong>, la que más se usa hoy en consulta, con tu edad, peso, altura y sexo. Eso da lo que gasta tu cuerpo en reposo (las calorías basales). Después se multiplica por tu actividad de un día normal: 1,2 si estás sentado casi todo el día, 1,375 si caminas a diario, 1,55 si trabajas de pie y moviéndote y 1,725 si tu trabajo es físico.</p>
+
+  <h2>Calorías para adelgazar: el déficit calórico</h2>
+  <p>Para bajar de peso hay que comer algo menos de lo que gastas. Te proponemos <strong>unas 400 kcal menos</strong> al día: es una bajada suave, que se nota en semanas y se aguanta mejor que una dieta muy estricta. Como orientación, un kilo de grasa son unas 7.700 kcal, así que 400 menos al día dan algo menos de medio kilo a la semana. No te proponemos bajar de 1.400 kcal: por debajo, mejor con un profesional.</p>
+
+  <h2>Calorías para ganar músculo</h2>
+  <p>Para ganar músculo hace falta ejercicio de fuerza y comer un poco más de lo que gastas: <strong>unas 250 kcal más</strong> al día, con suficiente proteína (mira la <a href="{{ '/calculadoras/proteina/' | relative_url }}">calculadora de proteína</a>).</p>
+
+  <h2>¿Y el deporte?</h2>
+  <p>No está incluido en el resultado, para no contarlo dos veces. Los días que entrenas gastas más, y eso depende de lo que hagas y cuánto tiempo.</p>
+
+  {% include calc-otras.html %}
+</section>
+<script src="{{ '/assets/js/calculadoras.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

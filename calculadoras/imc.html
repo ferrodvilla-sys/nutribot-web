@@ -1,0 +1,51 @@
+---
+layout: default
+title: "Calcular IMC: calculadora de índice de masa corporal (mujer y hombre)"
+description: "Calcula tu IMC al momento con tu peso y tu altura, y mira cuál es tu rango de peso saludable. Gratis, sin registrarte y sin guardar tus datos."
+keywords: [calcular imc, calculadora imc, imc mujer, imc hombre, índice de masa corporal, imc por edad, peso saludable, tabla imc]
+permalink: /calculadoras/imc/
+image: /assets/img/social.png
+---
+<section class="page calc">
+  <p class="kicker"><a href="{{ '/herramientas/' | relative_url }}">Herramientas</a> · Gratis · Sin registro</p>
+  <h1>Calcular tu IMC</h1>
+  <p class="lead">Pon tu peso y tu altura y te decimos tu índice de masa corporal y el rango de peso saludable para tu altura.</p>
+
+  <form class="calc-form" id="calc-form" data-calc="imc" novalidate>
+    {% include calc-campos.html campos="peso,altura" %}
+    <button type="submit" class="btn">Calcular mi IMC</button>
+  </form>
+  <div id="calc-res" class="calc-res" aria-live="polite" hidden></div>
+
+  {% include calc-cta.html campana="calc-imc" titulo="Nutribot te ayuda a cuidar tu peso sin hacer cuentas." %}
+
+  <h2>Cómo se calcula el IMC</h2>
+  <p>Se divide el peso en kilos entre la altura en metros al cuadrado. Por ejemplo, con 68 kg y 1,65 m: 68 ÷ (1,65 × 1,65) = <strong>25,0</strong>.</p>
+
+  <h2>Tabla del IMC (OMS)</h2>
+  <table class="calc-table">
+    <thead><tr><th>IMC</th><th>Qué significa</th></tr></thead>
+    <tbody>
+      <tr><td>Menos de 18,5</td><td>Por debajo del rango saludable</td></tr>
+      <tr><td>18,5 a 24,9</td><td>Rango saludable</td></tr>
+      <tr><td>25 a 29,9</td><td>Sobrepeso</td></tr>
+      <tr><td>30 o más</td><td>Obesidad</td></tr>
+    </tbody>
+  </table>
+
+  <h2>¿El IMC es distinto en mujer y en hombre, o según la edad?</h2>
+  <p>En adultos, no: la fórmula y la tabla son las mismas para mujeres y hombres de cualquier edad a partir de los 18 años. Lo que cambia con el sexo y la edad es cómo se reparte la grasa en el cuerpo, y eso el IMC no lo ve. Por eso conviene mirar también la cintura.</p>
+
+  <h2>¿Y en niños y adolescentes?</h2>
+  <p>Esta calculadora no sirve para menores de 18 años. En niños, el IMC se compara con unas tablas por edad y sexo (percentiles) que maneja el pediatra.</p>
+
+  <h2>Lo que el IMC no te dice</h2>
+  <ul>
+    <li><strong>No distingue músculo de grasa.</strong> Una persona que hace mucha fuerza puede salir con sobrepeso sin tenerlo.</li>
+    <li><strong>No dice dónde está la grasa.</strong> La que se acumula en la tripa es la que más conviene vigilar, y se ve mejor midiendo la cintura.</li>
+    <li><strong>No dice qué comes.</strong> Dos personas con el mismo IMC pueden comer de forma muy distinta.</li>
+  </ul>
+
+  {% include calc-otras.html %}
+</section>
+<script src="{{ '/assets/js/calculadoras.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

@@ -1,0 +1,5 @@
+<h2>Otras calculadoras</h2>
+<nav class="topic-nav calc-otras">
+  {% for h in site.data.herramientas %}{% if h.calculadora and h.url != page.url %}<a class="tag" href="{{ h.url | relative_url }}">{{ h.titulo }}</a>{% endif %}{% endfor %}
+</nav>
+<p class="calc-nota">Calculadora informativa para adultos sanos. No sustituye el consejo de tu médico o dietista-nutricionista, sobre todo si estás embarazada, das el pecho o tienes una enfermedad. <strong>No guardamos ni enviamos tus datos:</strong> el cálculo se hace en tu propio navegador.</p>
