@@ -7,6 +7,7 @@ title: "¿El turrón tiene gluten o lactosa? FODMAP y azúcar"
 description: "El turrón duro y blando clásico no suele llevar gluten, pero la oblea y los de chocolate crujiente pueden. Lactosa en los de chocolate con leche y yema. Los «sin azúcar» llevan polioles."
 keywords: ["el turron tiene gluten", "turron sin gluten", "el turron tiene lactosa", "turron fodmap", "turron sin azucar maltitol", "turron celiacos", "turron sin gluten y sin lactosa"]
 grupo: "Dulce"
+seccion: "Dulces y bebidas"
 resumen: "El turrón clásico de Jijona o de Alicante lleva almendra, miel, azúcar y clara de huevo: no suele llevar gluten ni lactosa. Pero la oblea, los de chocolate crujiente o con galleta pueden llevar gluten, y los de chocolate con leche llevan lactosa. Los «sin azúcar» suelen llevar maltitol."
 kcal: 500
 fibra_g: "5"

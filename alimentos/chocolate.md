@@ -7,6 +7,7 @@ title: "¿El chocolate tiene gluten o lactosa? FODMAP y raciones"
 description: "El chocolate negro no tiene gluten y es bajo en FODMAP en 30 g. El chocolate con leche lleva lactosa. Ojo con rellenos, galletas y trazas. Lo que conviene saber."
 keywords: ["el chocolate tiene gluten", "el chocolate tiene lactosa", "chocolate fodmap", "chocolate negro lactosa", "que chocolate puedo comer si soy intolerante a la lactosa", "chocolate sin gluten", "chocolate celiacos"]
 grupo: "Dulce"
+seccion: "Dulces y bebidas"
 resumen: "El chocolate puro (cacao, manteca de cacao y azúcar) no lleva gluten. El chocolate negro casi no tiene lactosa y es bajo en FODMAP en una ración de unos 30 g; el chocolate con leche y el blanco sí llevan lactosa. Lo que más hay que vigilar son rellenos, galletas, cereales y trazas."
 kcal: 580
 fibra_g: "11"

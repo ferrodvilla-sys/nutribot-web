@@ -7,6 +7,7 @@ title: "¿El trigo sarraceno tiene gluten? FODMAP y lactosa"
 description: "El trigo sarraceno (alforfón) no es trigo y no tiene gluten. Es bajo en FODMAP en ración normal. Si eres celíaco, mejor con «sin gluten» por trazas. Lo que conviene saber."
 keywords: ["trigo sarraceno tiene gluten", "tiene gluten el trigo sarraceno", "trigo sarraceno celiacos", "alforfon gluten", "trigo sarraceno fodmap", "harina de trigo sarraceno fodmap", "puede comer un celiaco trigo sarraceno"]
 grupo: "Pseudocereal"
+seccion: "Cereales, pan y semillas"
 resumen: "A pesar del nombre, el trigo sarraceno o alforfón no es trigo: es una semilla de otra familia y no lleva gluten. Es bajo en FODMAP en ración normal. Como se procesa a menudo junto al trigo, si eres celíaco busca el que pone «sin gluten»."
 kcal: 92
 fibra_g: "2,7"

@@ -7,6 +7,7 @@ title: "¿La cerveza tiene gluten? FODMAP, lactosa y gases"
 description: "La cerveza normal tiene gluten (cebada): solo la que pone «sin gluten» es apta para celíacos. En FODMAP es baja en una lata, pero el gas y el alcohol también cuentan."
 keywords: ["la cerveza tiene gluten", "cerveza sin gluten", "cerveza fodmap", "cerveza sin alcohol gluten", "la cerveza da gases", "la cerveza tiene lactosa", "cerveza celiacos"]
 grupo: "Bebida"
+seccion: "Dulces y bebidas"
 resumen: "La cerveza normal se hace con cebada y tiene gluten, así que no es apta para celíacos; solo la que pone «sin gluten». En FODMAP, según Monash, es baja en una lata. Pero el gas y el alcohol en sí pueden notarse en una tripa sensible."
 kcal: 43
 fibra_g: "0"

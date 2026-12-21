@@ -7,6 +7,7 @@ title: "¿La manzana es alta en FODMAP? Gases, sorbitol y fibra"
 description: "La manzana no tiene gluten ni lactosa, pero es alta en FODMAP: lleva fructosa en exceso y sorbitol, incluso en poca cantidad. Qué frutas suelen sentar mejor."
 keywords: ["manzana fodmap", "la manzana da gases", "manzana sorbitol", "manzana fructosa", "manzana y colon irritable", "zumo de manzana fodmap", "cuanta fibra tiene una manzana"]
 grupo: "Fruta"
+seccion: "Frutas y verduras"
 resumen: "La manzana no lleva gluten ni lactosa y tiene fibra, pero es alta en FODMAP: lleva más fructosa que glucosa y además sorbitol. En personas con la tripa sensible suele coincidir con gases o hinchazón, también en zumo, compota o sidra."
 kcal: 52
 fibra_g: "2,4"

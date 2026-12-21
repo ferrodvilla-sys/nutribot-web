@@ -7,6 +7,7 @@ title: "¿La lechuga da gases? FODMAP, gluten y fibra"
 description: "La lechuga no tiene gluten ni lactosa y es baja en FODMAP, casi sin límite. Si una ensalada te sienta mal, suele ser por lo que la acompaña. Lo que conviene saber."
 keywords: ["da gases la lechuga", "lechuga fodmap", "sienta mal la lechuga", "lechuga colon irritable", "lechuga hinchazon", "ensalada fodmap", "lechuga de noche"]
 grupo: "Verdura"
+seccion: "Frutas y verduras"
 resumen: "La lechuga no lleva gluten ni lactosa y es baja en FODMAP en cualquier ración normal. Aun así, hay gente que nota la tripa después de una ensalada grande: suele tener más que ver con la cantidad de fibra cruda o con lo que lleva la ensalada (cebolla, manzana, salsas)."
 kcal: 15
 fibra_g: "1,3"

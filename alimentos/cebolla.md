@@ -7,6 +7,7 @@ title: "¿La cebolla es alta en FODMAP? Gases, gluten y lactosa"
 description: "La cebolla no tiene gluten ni lactosa, pero es de los alimentos más altos en FODMAP (fructanos), incluso en poca cantidad. Qué partes y trucos suelen sentar mejor."
 keywords: ["cebolla fodmap", "la cebolla da gases", "cebolla y colon irritable", "sustituto cebolla fodmap", "cebolleta fodmap", "cebolla morada fodmap", "cebolla tiene gluten"]
 grupo: "Verdura"
+seccion: "Frutas y verduras"
 resumen: "La cebolla no lleva gluten ni lactosa, pero es uno de los alimentos con más FODMAP: tiene muchos fructanos, incluso en poca cantidad. A mucha gente con la tripa sensible le coincide con gases o hinchazón. La parte verde de la cebolleta y el cebollino sí suelen tolerarse."
 kcal: 40
 fibra_g: "1,7"

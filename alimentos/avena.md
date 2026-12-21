@@ -6,7 +6,8 @@ nombre: Avena
 title: "¿La avena tiene gluten? FODMAP, lactosa y fibra"
 description: "La avena no tiene el gluten del trigo, pero suele contaminarse: si eres celíaco, solo la que pone «sin gluten». En ración normal (unos 50 g) es baja en FODMAP. Raciones, fibra y lo que conviene saber."
 keywords: [avena tiene gluten, avena sin gluten, avena celiacos, avena fodmap, copos de avena fodmap, la avena da gases, avena lactosa, cuanta fibra tiene la avena, puede comer un celiaco avena]
-grupo: Cereal
+grupo: "Cereal"
+seccion: "Cereales, pan y semillas"
 resumen: "La avena no lleva el gluten del trigo, pero en el campo y en la fábrica suele mezclarse con trigo o cebada. Por eso, si eres celíaco, solo es segura la que pone «sin gluten» en el envase. En FODMAP, una ración normal de copos es baja, y tiene mucha fibra."
 kcal: 370
 fibra_g: "10"

@@ -7,6 +7,7 @@ title: "¿El boniato es bajo en FODMAP? Gases, gluten y fibra"
 description: "El boniato (batata) no tiene gluten ni lactosa. En ración moderada (unos 75 g) es bajo en FODMAP; en más cantidad sube el manitol. Fibra, raciones y lo que conviene saber."
 keywords: ["boniato fodmap", "batata fodmap", "da gases el boniato", "engorda el boniato", "boniato colon irritable", "boniato tiene gluten", "cuanta fibra tiene el boniato"]
 grupo: "Verdura"
+seccion: "Frutas y verduras"
 resumen: "El boniato o batata no lleva gluten ni lactosa y tiene más fibra que la patata. En FODMAP es bajo en ración moderada, pero en cantidad aumenta el manitol, un poliol que en algunas personas coincide con gases."
 kcal: 86
 fibra_g: "3"

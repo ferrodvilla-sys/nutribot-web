@@ -7,6 +7,7 @@ title: "¿El café es bajo en FODMAP? Gluten, lactosa y tripa"
 description: "El café solo no tiene gluten, lactosa ni FODMAP en una taza. Lo que suele cambiar las cosas es la leche, el tamaño y la cafeína. Café con leche, descafeinado y tripa sensible."
 keywords: ["cafe fodmap", "cafe descafeinado fodmap", "el cafe tiene gluten", "cafe con leche lactosa", "el cafe da gases", "cafe y colon irritable", "cafe soluble fodmap"]
 grupo: "Bebida"
+seccion: "Dulces y bebidas"
 resumen: "El café solo (expreso o soluble) no lleva gluten ni lactosa y es bajo en FODMAP en una taza normal. Lo que más cambia las cosas es la leche (lactosa) y la cafeína, que en algunas personas acelera el ritmo del intestino."
 kcal: 2
 fibra_g: "0"

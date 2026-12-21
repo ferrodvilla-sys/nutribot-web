@@ -7,6 +7,7 @@ title: "¿El yogur griego tiene lactosa? FODMAP y gluten"
 description: "El yogur griego tiene lactosa (unos 3-4 g por 100 g) y en ración normal es alto en FODMAP, salvo el «sin lactosa». No suele llevar gluten. Qué mirar en la etiqueta."
 keywords: ["yogur griego lactosa", "tiene lactosa el yogur griego", "yogur griego fodmap", "yogur griego sin lactosa", "yogur griego tiene gluten", "yogur griego proteina", "yogur griego engorda"]
 grupo: "Lácteo"
+seccion: "Lácteos y embutido"
 resumen: "El yogur griego sí lleva lactosa, aunque algo menos que la leche. En un envase normal suele ser alto en FODMAP por la lactosa, salvo que ponga «sin lactosa». No lleva gluten, pero los de sabores o con trocitos pueden llevar trazas."
 kcal: 130
 fibra_g: "0"

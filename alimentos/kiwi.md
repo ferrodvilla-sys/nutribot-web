@@ -7,6 +7,7 @@ title: "¿El kiwi es bajo en FODMAP? Fibra, gases y gluten"
 description: "El kiwi no tiene gluten ni lactosa y en ración normal (dos piezas pequeñas) es bajo en FODMAP. Mucha fibra y una de las frutas que suele sentar mejor."
 keywords: ["kiwi fodmap", "kiwi es bajo en fodmap", "el kiwi da gases", "kiwi estreñimiento", "cuanta fibra tiene el kiwi", "kiwi amarillo fodmap", "kiwi y colon irritable"]
 grupo: "Fruta"
+seccion: "Frutas y verduras"
 resumen: "El kiwi no lleva gluten ni lactosa. En una ración normal es bajo en FODMAP y tiene bastante fibra, por eso es una de las frutas que más se recomiendan cuando se sigue una dieta baja en FODMAP. Tanto el verde como el amarillo."
 kcal: 61
 fibra_g: "3"

@@ -7,6 +7,7 @@ title: "¿La patata tiene gluten? FODMAP, lactosa y fibra"
 description: "La patata no tiene gluten ni lactosa y es baja en FODMAP. Lo que hay que vigilar son las patatas fritas de bolsa con sabores, los rebozados y el aceite compartido en bares."
 keywords: ["patata tiene gluten", "patata fodmap", "patatas fritas sin gluten", "patatas fritas fodmap", "la patata da gases", "patata colon irritable", "tortilla de patata fodmap"]
 grupo: "Verdura"
+seccion: "Frutas y verduras"
 resumen: "La patata no lleva gluten ni lactosa y es baja en FODMAP, así que suele ser una base segura para la tripa sensible. Lo que puede cambiar las cosas es cómo se prepara: patatas de bolsa con sabores, purés de sobre con leche, rebozados o freidoras compartidas."
 kcal: 77
 fibra_g: "2,2"

@@ -7,6 +7,7 @@ title: "¿El plátano es bajo en FODMAP? Gases, gluten y lactosa"
 description: "El plátano no tiene gluten ni lactosa. Poco maduro es bajo en FODMAP; muy maduro sube en fructanos. Cuánto suele sentar bien, fibra y lo que conviene saber."
 keywords: ["platano fodmap", "platano es bajo en fodmap", "el platano da gases", "platano maduro fodmap", "platano y colon irritable", "cuanta fibra tiene un platano", "platano tiene gluten"]
 grupo: "Fruta"
+seccion: "Frutas y verduras"
 resumen: "El plátano no lleva gluten ni lactosa. En FODMAP depende de lo maduro que esté: poco maduro (firme, con algo de verde) suele ser bajo en FODMAP en una pieza; muy maduro (con manchas) acumula fructanos y la ración que suele sentar bien baja a un tercio."
 kcal: 90
 fibra_g: "2"

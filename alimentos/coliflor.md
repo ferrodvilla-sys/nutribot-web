@@ -7,6 +7,7 @@ title: "¿La coliflor da gases? FODMAP, gluten y lactosa"
 description: "La coliflor no tiene gluten ni lactosa, pero es alta en FODMAP (manitol, un poliol) incluso en poca cantidad. Por qué puede dar gases y qué verduras suelen sentar mejor."
 keywords: ["coliflor fodmap", "la coliflor da gases", "produce gases la coliflor", "coliflor manitol", "coliflor colon irritable", "arroz de coliflor fodmap", "coliflor hinchazon"]
 grupo: "Verdura"
+seccion: "Frutas y verduras"
 resumen: "La coliflor no lleva gluten ni lactosa, pero es alta en FODMAP: tiene manitol, un poliol que el intestino absorbe mal. Además tiene compuestos de azufre. En personas con la tripa sensible suele coincidir con gases o hinchazón."
 kcal: 25
 fibra_g: "2"

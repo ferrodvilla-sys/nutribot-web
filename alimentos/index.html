@@ -6,11 +6,17 @@ permalink: /alimentos/
 ---
 {% assign fichas = site.pages | where: "layout", "alimento" | sort: "nombre" %}
 <section class="page">
-  <p class="kicker"><a href="{{ '/herramientas/' | relative_url }}">Herramientas</a> · Gratis</p>
+  <p class="kicker"><a href="{{ '/herramientas/' | relative_url }}">Herramientas</a> · Gratis · {{ fichas.size }} alimentos</p>
   <h1>Alimentos: gluten, lactosa y FODMAP</h1>
   <p class="lead">Respuestas rápidas sobre alimentos de todos los días: si llevan gluten o lactosa, si son bajos en FODMAP y qué cantidad suele sentar bien.</p>
+  {% assign secciones = "Frutas y verduras|Legumbres|Cereales, pan y semillas|Lácteos y embutido|Dulces y bebidas" | split: "|" %}
+  {% for sec in secciones %}
+  {% assign items = fichas | where: "seccion", sec %}
+  <h2>{{ sec }}</h2>
   <ul class="al-lista">
-    {% for f in fichas %}<li><a href="{{ f.url | relative_url }}">{{ f.nombre }}</a></li>{% endfor %}
+    {% for f in items %}<li><a href="{{ f.url | relative_url }}">{{ f.nombre }}</a></li>{% endfor %}
   </ul>
+  {% endfor %}
+  <p>¿Buscas un código E de la etiqueta? Usa el <a href="{{ '/aditivos/' | relative_url }}">comprobador de aditivos</a>.</p>
   <p class="disclaimer">Información general, no sustituye el consejo de un profesional sanitario.</p>
 </section>
