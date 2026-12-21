@@ -692,3 +692,12 @@ svg.fill { fill: currentColor; stroke: none; }
 .al-resp-ley { font-size: .85rem; opacity: .7; margin: 0 0 1.4rem; }
 .al-lista { columns: 2 180px; padding-left: 1.1rem; }
 .tools-grid-2 { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+
+/* Menú en móvil: segunda línea con todas las secciones (arriba solo caben logo y botón) */
+.nav-sub { display: none; }
+@media (max-width: 640px) {
+  .nav-links a.nav-keep { display: none; }
+  .nav-sub { display: flex; justify-content: space-between; gap: 8px; padding: 0 16px 10px; max-width: 480px; margin: 0 auto; }
+  .nav-sub a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 14px; padding: 4px 2px; }
+  .nav-sub a:hover { color: var(--primary); }
+}

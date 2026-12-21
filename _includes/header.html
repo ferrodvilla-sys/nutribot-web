@@ -10,4 +10,11 @@
       {% unless page.sin_boton_app %}<a class="btn btn-sm" href="{{ '/app/' | relative_url }}">Descargar la app</a>{% endunless %}
     </div>
   </div>
+  {% comment %}Móvil: el menú de arriba no cabe, así que van en una segunda línea.{% endcomment %}
+  <div class="nav-sub">
+    <a href="{{ '/#funciones' | relative_url }}">La app</a>
+    <a href="{{ '/alimentos/' | relative_url }}">Alimentos</a>
+    <a href="{{ '/herramientas/' | relative_url }}">Herramientas</a>
+    <a href="{{ '/blog/' | relative_url }}">Blog</a>
+  </div>
 </nav>
