@@ -7,6 +7,7 @@ title: "¿El brócoli es bajo en FODMAP? Gases, fibra y gluten"
 description: "El brócoli no tiene gluten ni lactosa. Las cabezas (floretes) son bajas en FODMAP en ración normal; los tallos tienen más fructosa. Por qué puede dar gases y cómo tomarlo."
 keywords: ["brocoli fodmap", "brocoli es bajo en fodmap", "el brocoli da gases", "brocoli colon irritable", "tallo de brocoli fodmap", "cuanta fibra tiene el brocoli", "brocoli hinchazon"]
 grupo: "Verdura"
+seccion: "Frutas y verduras"
 resumen: "El brócoli no lleva gluten ni lactosa y tiene bastante fibra. En FODMAP cuenta qué parte comes: las cabezas o floretes son bajos en una ración normal; los tallos llevan más fructosa y la ración baja es menor."
 kcal: 34
 fibra_g: "2,6"

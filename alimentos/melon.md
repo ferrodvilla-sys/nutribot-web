@@ -7,6 +7,7 @@ title: "¿El melón es bajo en FODMAP? Gases, gluten y lactosa"
 description: "El melón no tiene gluten ni lactosa. En ración moderada (una tajada) suele ser bajo en FODMAP; en más cantidad sube la fructosa. La sandía, en cambio, es alta."
 keywords: ["melon fodmap", "melon es bajo en fodmap", "el melon da gases", "produce gases el melon", "melon y sandia fodmap", "melon colon irritable", "melon tiene gluten"]
 grupo: "Fruta"
+seccion: "Frutas y verduras"
 resumen: "El melón no lleva gluten ni lactosa. En una ración moderada suele ser bajo en FODMAP, pero en mucha cantidad sube la fructosa. Ojo con no confundirlo con la sandía, que sí es alta en FODMAP incluso en poca cantidad."
 kcal: 34
 fibra_g: "0,9"

@@ -7,6 +7,7 @@ title: "¿La quinoa tiene gluten? FODMAP, lactosa y fibra"
 description: "La quinoa no tiene gluten ni lactosa y es baja en FODMAP en ración normal. Si eres celíaco, mejor la que pone «sin gluten» por las trazas. Proteína, fibra y cómo prepararla."
 keywords: ["tiene gluten la quinoa", "quinoa celiacos", "quinoa fodmap", "quinoa da gases", "puede comer un celiaco quinoa", "quinoa proteina", "quinoa lactosa"]
 grupo: "Pseudocereal"
+seccion: "Cereales, pan y semillas"
 resumen: "La quinoa es una semilla, no un cereal, y no lleva gluten ni lactosa. Es baja en FODMAP en ración normal y tiene algo más de proteína y fibra que el arroz. Si eres celíaco, elige la que pone «sin gluten» por posibles trazas de otros cereales."
 kcal: 120
 fibra_g: "2,8"

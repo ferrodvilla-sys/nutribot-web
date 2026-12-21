@@ -7,6 +7,7 @@ title: "¿El jamón tiene gluten o lactosa? FODMAP y sal"
 description: "El jamón serrano o ibérico no tiene gluten ni lactosa y es bajo en FODMAP. El jamón cocido (york) a veces lleva lactosa, almidones o cebolla: mira la etiqueta. Y ojo con la sal."
 keywords: ["el jamon tiene gluten", "el jamon tiene lactosa", "jamon serrano gluten", "jamon york lactosa", "jamon cocido gluten", "jamon fodmap", "el jamon tiene gluten o lactosa"]
 grupo: "Embutido"
+seccion: "Lácteos y embutido"
 resumen: "El jamón curado (serrano o ibérico) solo lleva pata de cerdo y sal: no tiene gluten, lactosa ni FODMAP. El jamón cocido o «de york» es otra historia: muchos llevan lactosa, almidones, azúcares o aromas. Lo que hay que vigilar en el curado es la sal."
 kcal: 240
 fibra_g: "0"

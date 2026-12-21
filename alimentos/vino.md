@@ -7,6 +7,7 @@ title: "¿El vino tiene gluten o lactosa? FODMAP y sulfitos"
 description: "El vino no tiene gluten ni lactosa. El tinto y el blanco secos son bajos en FODMAP en una copa; los dulces no. Casi todos llevan sulfitos, que deben declararse en la etiqueta."
 keywords: ["vino tiene gluten", "vino fodmap", "vino tinto fodmap", "vino sulfitos", "vino tiene lactosa", "el vino da gases", "vino dulce fodmap"]
 grupo: "Bebida"
+seccion: "Dulces y bebidas"
 resumen: "El vino no lleva gluten ni lactosa. El tinto, el blanco y el rosado secos son bajos en FODMAP en una copa; los vinos dulces y de postre tienen más fructosa. Casi todos llevan sulfitos, que deben aparecer en la etiqueta como «contiene sulfitos»."
 kcal: 83
 fibra_g: "0"

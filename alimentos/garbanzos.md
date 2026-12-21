@@ -7,6 +7,7 @@ title: "¿Los garbanzos son altos en FODMAP? Gases, gluten y lactosa"
 description: "Los garbanzos no tienen gluten ni lactosa. Cocidos en casa son altos en FODMAP (GOS); los de bote bien enjuagados son bajos en ración pequeña. Trucos para que sienten mejor."
 keywords: ["garbanzos fodmap", "garbanzos de bote fodmap", "los garbanzos dan gases", "garbanzos colon irritable", "garbanzos tienen gluten", "como cocinar garbanzos para que no den gases", "cuanta proteina tienen los garbanzos"]
 grupo: "Legumbre"
+seccion: "Legumbres"
 resumen: "Los garbanzos no llevan gluten ni lactosa y tienen mucha fibra y proteína. En FODMAP son altos en GOS, que fermentan en el colon. Los de bote, bien enjuagados, pierden parte de esos GOS en el agua y en ración pequeña suelen tolerarse mejor."
 kcal: 140
 fibra_g: "6"

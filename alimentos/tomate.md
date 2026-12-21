@@ -6,7 +6,8 @@ nombre: Tomate
 title: "¿El tomate es bajo en FODMAP? Gluten, lactosa y fibra"
 description: "El tomate no tiene gluten ni lactosa. En ración pequeña (medio tomate) es bajo en FODMAP; en más cantidad, el tomate seco, el concentrado y el tomate frito con ajo o cebolla suben. Lo que conviene saber."
 keywords: [tomate fodmap, tomate es bajo en fodmap, el tomate da gases, tomate tiene gluten, tomate frito sin gluten, tomate tiene sorbitol, tomate y colon irritable, tomate crudo gases]
-grupo: Verdura
+grupo: "Verdura"
+seccion: "Frutas y verduras"
 resumen: "El tomate no lleva gluten ni lactosa. En una ración pequeña suele ser bajo en FODMAP, pero la cantidad importa: en raciones grandes, en el tomate seco y en el concentrado sube la fructosa. Y en el tomate frito o las salsas de bote, lo que suele cambiar las cosas son el ajo y la cebolla que llevan."
 kcal: 20
 fibra_g: "1,2"

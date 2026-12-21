@@ -7,6 +7,7 @@ title: "¿El kéfir tiene lactosa? FODMAP, gluten y gases"
 description: "El kéfir de leche tiene menos lactosa que la leche, pero sí lleva. En un vaso normal suele ser alto en FODMAP; existe kéfir sin lactosa. Lo que conviene saber."
 keywords: ["tiene lactosa el kefir", "kefir lactosa", "kefir fodmap", "kefir sin lactosa", "kefir da gases", "kefir tiene gluten", "es bueno el kefir para el estreñimiento"]
 grupo: "Lácteo"
+seccion: "Lácteos y embutido"
 resumen: "El kéfir es leche fermentada con bacterias y levaduras. La fermentación consume parte de la lactosa, pero el kéfir de leche sigue llevando bastante. En un vaso normal suele ser alto en FODMAP, salvo el «sin lactosa». No lleva gluten."
 kcal: 60
 fibra_g: "0"

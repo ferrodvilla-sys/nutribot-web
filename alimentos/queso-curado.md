@@ -7,6 +7,7 @@ title: "¿El queso curado tiene lactosa? Gluten y FODMAP"
 description: "El queso curado casi no tiene lactosa (menos de 0,1 g por 100 g en muchos), no lleva gluten y es bajo en FODMAP. Por qué y qué quesos suelen sentar peor."
 keywords: ["queso curado lactosa", "el queso tiene lactosa", "queso curado intolerancia lactosa", "que queso puedo comer si soy intolerante a la lactosa", "queso parmesano lactosa", "queso fodmap", "el queso tiene gluten"]
 grupo: "Lácteo"
+seccion: "Lácteos y embutido"
 resumen: "El queso curado casi no tiene lactosa: durante la maduración, las bacterias la consumen. Muchos curados (manchego curado, parmesano, emmental, gouda viejo) tienen menos de 0,1 g por 100 g. No lleva gluten y es bajo en FODMAP. Los quesos frescos, en cambio, sí tienen lactosa."
 kcal: 400
 fibra_g: "0"

@@ -7,6 +7,7 @@ title: "¿El pan de centeno tiene gluten? FODMAP y lactosa"
 description: "El pan de centeno sí tiene gluten: no es apto para celíacos. Además suele ser alto en FODMAP (fructanos). Qué panes suelen sentar mejor si tienes la tripa sensible."
 keywords: ["pan de centeno tiene gluten", "tiene gluten el centeno", "pan de centeno fodmap", "centeno celiacos", "pan de centeno gases", "pan de masa madre fodmap", "que pan puedo comer con colon irritable"]
 grupo: "Pan"
+seccion: "Cereales, pan y semillas"
 resumen: "El centeno es uno de los cereales con gluten, junto al trigo y la cebada, así que el pan de centeno no es apto para celíacos. En FODMAP suele ser alto en fructanos, aunque la masa madre de fermentación larga puede bajarlos."
 kcal: 250
 fibra_g: "6"

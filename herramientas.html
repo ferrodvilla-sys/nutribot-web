@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Herramientas de Nutribot: calculadoras, aditivos y alérgenos"
-description: "Herramientas online de Nutribot. Para ti: calculadoras de IMC, calorías, proteína y macros, y comprobador de aditivos E. Para negocios: tabla de alérgenos para bares y restaurantes en PDF. Cada una indica si es gratis."
+title: "Herramientas de Nutribot: alimentos, aditivos, calculadoras y alérgenos"
+description: "Herramientas online de Nutribot. Fichas de alimentos (gluten, lactosa y FODMAP), comprobador de aditivos E y calculadoras de IMC, calorías, proteína y macros. Para negocios: tabla de alérgenos para bares y restaurantes en PDF. Cada una indica si es gratis."
 permalink: /herramientas/
 sin_boton_app: true
 ---
@@ -9,9 +9,12 @@ sin_boton_app: true
   <p class="kicker">Herramientas</p>
   <h1>Herramientas de Nutribot</h1>
   <p class="lead">Soluciones sencillas a problemas concretos, en el navegador y sin instalar nada. Cada herramienta indica si es gratis o de pago.</p>
-  <h2>Para ti</h2>
-  <p>Para entender lo que compras y lo que comes.</p>
-  {% include herramientas-lista.html grupo="Para ti" %}
+  <h2>Consulta un alimento o un aditivo</h2>
+  <p>Si lleva gluten o lactosa, si es bajo en FODMAP y qué es cada código E de la etiqueta.</p>
+  {% include herramientas-lista.html grupo="Para ti" calc="no" %}
+  <h2>Calculadoras</h2>
+  <p>Tu IMC, las calorías y la proteína que necesitas y tus macros.</p>
+  {% include herramientas-lista.html grupo="Para ti" calc="si" %}
   <h2>Para negocios</h2>
   <p>Para bares, restaurantes y pequeños productores. Más adelante: etiquetas para productos artesanos.</p>
   {% include herramientas-lista.html grupo="Para negocios" %}

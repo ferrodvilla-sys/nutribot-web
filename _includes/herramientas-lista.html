@@ -1,5 +1,5 @@
-{% assign grupo_lista = site.data.herramientas %}{% if include.grupo %}{% assign grupo_lista = site.data.herramientas | where: "grupo", include.grupo %}{% endif %}
-<div class="tools-grid">
+{% assign grupo_lista = site.data.herramientas %}{% if include.grupo %}{% assign grupo_lista = site.data.herramientas | where: "grupo", include.grupo %}{% endif %}{% if include.calc == "si" %}{% assign grupo_lista = grupo_lista | where: "calculadora", true %}{% elsif include.calc == "no" %}{% assign grupo_lista = grupo_lista | where_exp: "h", "h.calculadora != true" %}{% endif %}
+<div class="tools-grid{% if include.calc == "si" %} tools-grid-2{% endif %}">
   {% for h in grupo_lista %}
   <a class="tool-card" href="{{ h.url | relative_url }}">
     <span class="tool-top">{% include icon.html name=h.icono %}<span class="tool-badge{% if h.precio != 'Gratis' %} tool-paid{% endif %}">{{ h.precio }}</span></span>

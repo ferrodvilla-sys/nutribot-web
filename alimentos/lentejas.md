@@ -7,6 +7,7 @@ title: "¿Las lentejas son altas en FODMAP? Gases, gluten y fibra"
 description: "Las lentejas no tienen gluten ni lactosa, pero son altas en FODMAP (GOS) en ración normal. Las de bote enjuagadas, en ración pequeña, suelen tolerarse mejor. Trucos y raciones."
 keywords: ["lentejas fodmap", "lentejas de bote fodmap", "las lentejas dan gases", "lentejas colon irritable", "lentejas tienen gluten", "cuanta proteina tienen las lentejas", "lentejas rojas fodmap"]
 grupo: "Legumbre"
+seccion: "Legumbres"
 resumen: "Las lentejas no llevan gluten ni lactosa y tienen mucha fibra, proteína y hierro. En FODMAP son altas en GOS en una ración normal. Las de bote, escurridas y enjuagadas, son bajas en ración pequeña, y suele ayudar no cocinarlas con cebolla ni ajo."
 kcal: 116
 fibra_g: "8"

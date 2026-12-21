@@ -1,5 +1,12 @@
 # Herramientas de la web (página /herramientas/, portada y menú).
 # grupo: «Para ti» o «Para negocios». precio: «Gratis» o «De pago».
+- titulo: ¿Tiene gluten, lactosa o FODMAP?
+  url: /alimentos/
+  icono: search
+  precio: Gratis
+  grupo: Para ti
+  corto: fichas de alimentos
+  texto: Respuestas rápidas de 30 alimentos de todos los días, con la cantidad que suele sentar bien.
 - titulo: Calcular tu IMC
   url: /calculadoras/imc/
   icono: user
@@ -10,7 +17,7 @@
   texto: Con tu peso y tu altura, tu índice de masa corporal y tu rango de peso saludable.
 - titulo: ¿Cuántas calorías necesito?
   url: /calculadoras/calorias/
-  icono: fill
+  icono: flame
   precio: Gratis
   grupo: Para ti
   calculadora: true
@@ -32,13 +39,6 @@
   calculadora: true
   corto: calculadora de macros
   texto: Calorías, proteína, hidratos y grasas en gramos para adelgazar o ganar músculo.
-- titulo: ¿Tiene gluten, lactosa o FODMAP?
-  url: /alimentos/
-  icono: leaf
-  precio: Gratis
-  grupo: Para ti
-  corto: fichas de alimentos
-  texto: Respuestas rápidas de 30 alimentos de todos los días, con la cantidad que suele sentar bien.
 - titulo: Comprobador de aditivos E
   url: /aditivos/
   icono: flask

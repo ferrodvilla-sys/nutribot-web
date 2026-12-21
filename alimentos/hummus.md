@@ -7,6 +7,7 @@ title: "¿El hummus tiene gluten? FODMAP, lactosa y sésamo"
 description: "El hummus no suele tener gluten ni lactosa, pero lleva sésamo (alérgeno) y es alto en FODMAP por el garbanzo y el ajo. Cuánto suele sentar bien y qué mirar en la etiqueta."
 keywords: ["el hummus tiene gluten", "hummus fodmap", "el hummus da gases", "hummus engorda", "hummus sesamo alergia", "hummus tiene proteina", "hummus lactosa"]
 grupo: "Plato preparado"
+seccion: "Legumbres"
 resumen: "El hummus es puré de garbanzos con tahini (pasta de sésamo), limón, aceite y ajo. No suele llevar gluten ni lactosa, pero sí sésamo, que es uno de los 14 alérgenos. En FODMAP suele ser alto por los garbanzos y el ajo, salvo en cantidad muy pequeña."
 kcal: 230
 fibra_g: "5"

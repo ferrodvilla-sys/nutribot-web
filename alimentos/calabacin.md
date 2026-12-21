@@ -7,6 +7,7 @@ title: "¿El calabacín es bajo en FODMAP? Gases, gluten y fibra"
 description: "El calabacín no tiene gluten ni lactosa y es bajo en FODMAP en ración moderada (unos 65 g); en más cantidad suben los fructanos. Cómo tomarlo si tienes la tripa sensible."
 keywords: ["calabacin fodmap", "calabacin es bajo en fodmap", "da gases el calabacin", "calabacin colon irritable", "crema de calabacin fodmap", "calabacin hinchazon", "calabacin tiene gluten"]
 grupo: "Verdura"
+seccion: "Frutas y verduras"
 resumen: "El calabacín no lleva gluten ni lactosa y es una verdura ligera. En FODMAP es bajo en ración moderada, pero en raciones grandes (como un plato hondo de crema) suben los fructanos."
 kcal: 17
 fibra_g: "1"

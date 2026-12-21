@@ -6,7 +6,8 @@ nombre: Aguacate
 title: "¿El aguacate es bajo en FODMAP? Gluten, lactosa y fibra"
 description: "El aguacate no tiene gluten ni lactosa. En ración pequeña (unos 30 g) suele tolerarse en la dieta baja en FODMAP; medio aguacate ya es alto en polioles. Raciones, fibra y lo que conviene saber."
 keywords: [aguacate fodmap, aguacate es bajo en fodmap, el aguacate da gases, aguacate sorbitol, aguacate tiene gluten, aguacate y colon irritable, aguacate polioles, cuanto aguacate fodmap]
-grupo: Fruta
+grupo: "Fruta"
+seccion: "Frutas y verduras"
 resumen: "El aguacate no lleva gluten ni lactosa y tiene mucha fibra. En FODMAP la clave es la cantidad: en ración pequeña suele tolerarse, pero medio aguacate ya lleva muchos polioles, un tipo de azúcar que el intestino absorbe mal y que en algunas personas coincide con gases o hinchazón."
 kcal: 160
 fibra_g: "6,7"

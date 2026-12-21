@@ -7,6 +7,7 @@ title: "¿El arroz tiene gluten? FODMAP, lactosa y fibra"
 description: "El arroz no tiene gluten ni lactosa y es bajo en FODMAP: es de las bases más seguras para celíacos y tripas sensibles. Lo que hay que mirar son los preparados y los rebozados."
 keywords: ["el arroz tiene gluten", "arroz celiacos", "arroz fodmap", "da gases el arroz", "arroz integral fodmap", "arroz colon irritable", "puede comer un celiaco arroz"]
 grupo: "Cereal"
+seccion: "Cereales, pan y semillas"
 resumen: "El arroz no lleva gluten ni lactosa y es bajo en FODMAP en raciones normales, también el integral. Por eso es una de las bases más usadas en la dieta sin gluten y en la baja en FODMAP. Lo que puede cambiar las cosas son los arroces preparados, los caldos y algunas bebidas de arroz."
 kcal: 130
 fibra_g: "0,4"
