@@ -32,6 +32,13 @@
   calculadora: true
   corto: calculadora de macros
   texto: Calorías, proteína, hidratos y grasas en gramos para adelgazar o ganar músculo.
+- titulo: ¿Tiene gluten, lactosa o FODMAP?
+  url: /alimentos/
+  icono: leaf
+  precio: Gratis
+  grupo: Para ti
+  corto: fichas de alimentos
+  texto: Respuestas rápidas de 30 alimentos de todos los días, con la cantidad que suele sentar bien.
 - titulo: Comprobador de aditivos E
   url: /aditivos/
   icono: flask

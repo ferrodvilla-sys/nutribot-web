@@ -22,7 +22,7 @@ Colores de la respuesta rápida: verde = no / bajo · ambar = depende de la cant
     </div>
     {% endfor %}
   </div>
-  <p class="al-resp-ley">Datos por 100 g: {{ page.kcal }} kcal · {{ page.fibra_g }} g de fibra · {{ page.proteina_g }} g de proteína.</p>
+  <p class="al-resp-ley">Datos por {{ page.por | default: "100 g" }}{% if page.datos_de %} ({{ page.datos_de }}){% endif %}: {{ page.kcal }} kcal · {{ page.fibra_g }} g de fibra · {{ page.proteina_g }} g de proteína.</p>
 
   <div class="post-body">
     {{ content }}
