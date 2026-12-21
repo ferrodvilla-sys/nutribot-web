@@ -1,0 +1,16 @@
+---
+layout: default
+title: "Alimentos: ¿tiene gluten, lactosa o FODMAP?"
+description: "Respuestas rápidas sobre alimentos de todos los días: si tienen gluten o lactosa, si son bajos en FODMAP, cuánta fibra tienen y qué cantidad suele sentar bien."
+permalink: /alimentos/
+---
+{% assign fichas = site.pages | where: "layout", "alimento" | sort: "nombre" %}
+<section class="page">
+  <p class="kicker"><a href="{{ '/herramientas/' | relative_url }}">Herramientas</a> · Gratis</p>
+  <h1>Alimentos: gluten, lactosa y FODMAP</h1>
+  <p class="lead">Respuestas rápidas sobre alimentos de todos los días: si llevan gluten o lactosa, si son bajos en FODMAP y qué cantidad suele sentar bien.</p>
+  <ul class="al-lista">
+    {% for f in fichas %}<li><a href="{{ f.url | relative_url }}">{{ f.nombre }}</a></li>{% endfor %}
+  </ul>
+  <p class="disclaimer">Información general, no sustituye el consejo de un profesional sanitario.</p>
+</section>
