@@ -95,3 +95,28 @@
 - url: /aditivos/almidon-modificado/
   nombre: "Almidón modificado"
   codes: [E1404, E1410, E1412, E1413, E1414, E1420, E1422, E1440, E1442, E1450, E1451, E1452]
+
+- url: /aditivos/e-471/
+  nombre: "E-471 · Mono y diglicéridos"
+  codes: [E471]
+- url: /aditivos/e-412/
+  nombre: "E-412 · Goma guar"
+  codes: [E412]
+- url: /aditivos/e-331/
+  nombre: "E-331 · Citratos de sodio"
+  codes: [E331]
+- url: /aditivos/e-300/
+  nombre: "E-300 · Ácido ascórbico (vitamina C)"
+  codes: [E300, E301, E302]
+- url: /aditivos/e-500/
+  nombre: "E-500 · Carbonatos sódicos (bicarbonato)"
+  codes: [E500]
+- url: /aditivos/e-440/
+  nombre: "E-440 · Pectinas"
+  codes: [E440]
+- url: /aditivos/e-160/
+  nombre: "E-160 · Carotenoides (a, b, c, d, e)"
+  codes: [E160A, E160B, E160C, E160D, E160E]
+- url: /aditivos/e-270/
+  nombre: "E-270 · Ácido láctico"
+  codes: [E270]
