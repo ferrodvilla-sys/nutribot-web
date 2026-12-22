@@ -1,22 +1,22 @@
 ---
 layout: default
-title: "Tabla de alérgenos para restaurantes y bares, gratis y en PDF"
-description: "Escribe tus platos o pega tu carta y te proponemos los ingredientes y los 14 alérgenos de cada plato. Tú lo revisas y descargas la tabla de alérgenos y el cartel en PDF. Gratis, sin registrarte."
-keywords: [tabla de alérgenos para restaurantes, tabla de alérgenos gratis, carta de alérgenos bar, 14 alérgenos, cartel de alérgenos, alérgenos hostelería, plantilla alérgenos PDF, reglamento 1169/2011]
+title: "Tabla de alérgenos para restaurante en Excel y PDF, gratis"
+description: "Plantilla de los 14 alérgenos para bares y restaurantes, ya rellena: escribe tus platos o pega tu carta, revisa los alérgenos que te proponemos y descarga la tabla en Excel o en PDF con el cartel. Gratis, sin registrarte."
+keywords: [tabla de alérgenos para restaurante, tabla de alérgenos excel, plantilla alérgenos excel gratis, tabla de alérgenos pdf, plantilla alérgenos para rellenar, plantilla alérgenos hostelería, tabla de alérgenos para restaurantes, tabla de alérgenos gratis, carta de alérgenos bar, 14 alérgenos, cartel de alérgenos, alérgenos hostelería, plantilla alérgenos PDF, reglamento 1169/2011]
 permalink: /restaurantes/alergenos/
 sin_boton_app: true
 image: /assets/img/alergenos-bar-og.png
 ---
 {% comment %}
-Herramienta gratuita para bares y restaurantes: tabla de los 14 alérgenos y cartel en PDF.
+Herramienta gratuita para bares y restaurantes: tabla de los 14 alérgenos en Excel (.xlsx) y en PDF, más el cartel.
 El detector, el buscador de platos y el lector de cartas son los de la app (repo nutriapp), empaquetados
 con _herramientas/alergenos-generar.mjs en assets/js/alergenos-motor.js + assets/data/alergenos-platos.json.
 Todo funciona en el navegador: no se envía nada a ningún sitio (el borrador se guarda solo en este navegador).
 {% endcomment %}
 <section class="page alergenos">
   <p class="al-by"><img src="{{ '/assets/img/logo.svg' | relative_url }}" alt="" width="40" height="40"><span><strong>Nutribot</strong> · <em>Come mejor para ti</em><small>Herramienta gratis para bares y restaurantes</small></span></p>
-  <h1>Tabla de alérgenos para tu bar o restaurante</h1>
-  <p class="lead">Escribe tus platos o pega tu carta. Te proponemos los ingredientes y los alérgenos de cada uno; tú los revisas y descargas en PDF la <strong>tabla de los 14 alérgenos</strong> y el <strong>cartel</strong> para la pared. Gratis, sin registrarte y sin enviar nada: todo se hace en tu navegador.</p>
+  <h1>Tabla de alérgenos para restaurante <span class="al-h1-sub">(Excel y PDF)</span></h1>
+  <p class="lead">Escribe tus platos o pega tu carta. Te proponemos los ingredientes y los alérgenos de cada uno; tú los revisas y descargas la <strong>tabla de los 14 alérgenos</strong> en <strong>Excel</strong> (para seguir cambiándola) o en <strong>PDF</strong> con el <strong>cartel</strong> para la pared. Gratis, sin registrarte y sin enviar nada: todo se hace en tu navegador.</p>
 
   <div class="al-step">
     <h2><span class="al-n">1</span>Tu local</h2>
@@ -59,9 +59,10 @@ Todo funciona en el navegador: no se envía nada a ningún sitio (el borrador se
     <label class="al-check"><input type="checkbox" id="al-ok"> He revisado los ingredientes y los alérgenos de cada plato. Sé que la información es responsabilidad de mi establecimiento.</label>
     <div class="ad-actions">
       <button type="button" class="btn" id="al-pdf" disabled>Descargar PDF</button>
+      <button type="button" class="btn" id="al-xlsx" disabled>Descargar Excel</button>
       <button type="button" class="btn btn-ghost" id="al-clear">Empezar de nuevo</button>
     </div>
-    <p class="al-help">Se abre la ventana de imprimir: elige <strong>«Guardar como PDF»</strong> para guardarlo, o tu impresora. Salen dos hojas: la tabla (en horizontal) y el cartel. Tu lista se queda guardada en este navegador para cuando vuelvas.</p>
+    <p class="al-help"><strong>PDF:</strong> se abre la ventana de imprimir; elige <strong>«Guardar como PDF»</strong> o tu impresora. Salen dos hojas: la tabla (en horizontal) y el cartel.<br><strong>Excel:</strong> se descarga un archivo .xlsx con la tabla y los ingredientes de cada plato, que puedes abrir y cambiar en Excel, Google Sheets o LibreOffice.<br>Tu lista se queda guardada en este navegador para cuando vuelvas.</p>
   </div>
 
   <h2>Qué dice la ley sobre los alérgenos en bares y restaurantes</h2>
@@ -223,7 +224,7 @@ Todo funciona en el navegador: no se envía nada a ningún sitio (el borrador se
       list.appendChild(card);
     });
     table($('al-preview'), M, false);
-    $('al-pdf').disabled = !(state.dishes.length && $('al-ok').checked);
+    $('al-pdf').disabled = $('al-xlsx').disabled = !(state.dishes.length && $('al-ok').checked);
   }
 
   function table(t, M, print) {
@@ -292,6 +293,78 @@ Todo funciona en el navegador: no se envía nada a ningún sitio (el borrador se
     p.appendChild(s1); p.appendChild(s2);
   }
 
+  // Excel (.xlsx) hecho aquí mismo, sin librerías: un .zip sin comprimir con las hojas en XML.
+  var CRC = (function () { var t = [], c, n, k; for (n = 0; n < 256; n++) { c = n; for (k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  function crc32(b) { var c = 0xFFFFFFFF; for (var i = 0; i < b.length; i++) c = CRC[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+  function zip(files) {
+    var enc = new TextEncoder(), parts = [], central = [], off = 0;
+    function u16(v) { return [v & 255, (v >>> 8) & 255]; }
+    function u32(v) { return [v & 255, (v >>> 8) & 255, (v >>> 16) & 255, (v >>> 24) & 255]; }
+    files.forEach(function (f) {
+      var name = enc.encode(f[0]), data = enc.encode(f[1]), crc = crc32(data);
+      var common = [].concat(u16(20), u16(0x0800), u16(0), u16(0), u16(0x21), u32(crc), u32(data.length), u32(data.length), u16(name.length), u16(0));
+      var local = new Uint8Array([].concat(u32(0x04034b50), common));
+      parts.push(local, name, data);
+      central.push(new Uint8Array([].concat(u32(0x02014b50), u16(20), common, u16(0), u16(0), u16(0), u32(0), u32(off))), name);
+      off += local.length + name.length + data.length;
+    });
+    var csize = central.reduce(function (s, b) { return s + b.length; }, 0);
+    var end = new Uint8Array([].concat(u32(0x06054b50), u16(0), u16(0), u16(files.length), u16(files.length), u32(csize), u32(off), u16(0)));
+    return new Blob(parts.concat(central, [end]), { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
+  }
+  function xesc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, ''); }
+  function colName(i) { var s = ''; i++; while (i) { var m = (i - 1) % 26; s = String.fromCharCode(65 + m) + s; i = Math.floor((i - 1) / 26); } return s; }
+  function buildXlsx() {
+    var M = marks(), bar = state.bar || 'Nuestro establecimiento', rows = [], merges = [];
+    var last = A.EU.length + 1; // Plato + 14 alérgenos + Ingredientes
+    function row(cells, ht) { rows.push({ c: cells, ht: ht }); return rows.length; }
+    function wide(text, style, ht) { var r = row([[text, style]], ht); merges.push('A' + r + ':' + colName(last) + r); }
+    wide('Información sobre alérgenos · ' + bar, 1);
+    wide('X = Contiene   ·   T = Puede contener trazas' + (state.fry === 'si' ? ' (freidora compartida)' : '') + (state.grill === 'si' ? (state.fry === 'si' ? ' y plancha compartida' : ' (plancha compartida)') : '') + '   ·   Actualizado: ' + today(), 0);
+    row([]);
+    var headRow = row([['Plato', 2]].concat(A.EU.map(function (a) { return [a.label, 2]; }), [['Ingredientes', 2]]), 48);
+    state.dishes.forEach(function (d, i) {
+      row([[d.name, 4]].concat(A.EU.map(function (a) { var v = M[i][a.key]; return [v === 'C' ? 'X' : v, v === 'C' ? 3 : v === 'T' ? 5 : 6]; }), [[d.ing, 7]]));
+    });
+    row([]);
+    wide('Información facilitada por el establecimiento según el Reglamento (UE) 1169/2011 y el Real Decreto 126/2015. Si tiene alguna alergia o intolerancia, comuníquelo a nuestro personal antes de pedir.', 7, 32);
+    wide('Tabla hecha gratis en nutribot.eu/restaurantes/alergenos/', 0);
+    var sheet = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">' +
+      '<sheetPr><pageSetUpPr fitToPage="1"/></sheetPr><sheetViews><sheetView workbookViewId="0"><pane xSplit="1" ySplit="' + headRow + '" topLeftCell="B' + (headRow + 1) + '" activePane="bottomRight" state="frozen"/></sheetView></sheetViews>' +
+      '<cols><col min="1" max="1" width="32" customWidth="1"/><col min="2" max="' + (last) + '" width="11" customWidth="1"/><col min="' + (last + 1) + '" max="' + (last + 1) + '" width="60" customWidth="1"/></cols><sheetData>' +
+      rows.map(function (r, ri) {
+        return '<row r="' + (ri + 1) + '"' + (r.ht ? ' ht="' + r.ht + '" customHeight="1"' : '') + '>' + r.c.map(function (c, ci) {
+          var ref = colName(ci) + (ri + 1);
+          return c[0] ? '<c r="' + ref + '" s="' + c[1] + '" t="inlineStr"><is><t xml:space="preserve">' + xesc(c[0]) + '</t></is></c>' : '<c r="' + ref + '" s="' + c[1] + '"/>';
+        }).join('') + '</row>';
+      }).join('') + '</sheetData><mergeCells count="' + merges.length + '">' + merges.map(function (m) { return '<mergeCell ref="' + m + '"/>'; }).join('') + '</mergeCells>' +
+      '<pageMargins left="0.4" right="0.4" top="0.5" bottom="0.5" header="0.3" footer="0.3"/><pageSetup paperSize="9" orientation="landscape" fitToWidth="1" fitToHeight="0"/></worksheet>';
+    var thin = '<left style="thin"><color rgb="FFBBBBBB"/></left><right style="thin"><color rgb="FFBBBBBB"/></right><top style="thin"><color rgb="FFBBBBBB"/></top><bottom style="thin"><color rgb="FFBBBBBB"/></bottom><diagonal/>';
+    var styles = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">' +
+      '<fonts count="4"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="14"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font></fonts>' +
+      '<fills count="5"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFE8F5EE"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FF1F8A5B"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFFFF1D6"/></patternFill></fill></fills>' +
+      '<borders count="2"><border><left/><right/><top/><bottom/><diagonal/></border><border>' + thin + '</border></borders>' +
+      '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="8">' +
+      '<xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/>' +
+      '<xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/>' +
+      '<xf numFmtId="0" fontId="2" fillId="2" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf>' +
+      '<xf numFmtId="0" fontId="3" fillId="3" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf>' +
+      '<xf numFmtId="0" fontId="2" fillId="0" borderId="1" xfId="0" applyFont="1" applyBorder="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf>' +
+      '<xf numFmtId="0" fontId="2" fillId="4" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf>' +
+      '<xf numFmtId="0" fontId="0" fillId="0" borderId="1" xfId="0" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf>' +
+      '<xf numFmtId="0" fontId="0" fillId="0" borderId="1" xfId="0" applyBorder="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf>' +
+      '</cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>';
+    return zip([
+      ['[Content_Types].xml', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>'],
+      ['_rels/.rels', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>'],
+      ['xl/workbook.xml', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Alérgenos" sheetId="1" r:id="rId1"/></sheets></workbook>'],
+      ['xl/_rels/workbook.xml.rels', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>'],
+      ['xl/styles.xml', styles],
+      ['xl/worksheets/sheet1.xml', sheet]
+    ]);
+  }
+  function fileName(ext) { return 'Alergenos ' + String(state.bar || 'mi local').replace(/[\\/:*?"<>|]+/g, '').trim() + '.' + ext; }
+
   restore();
   $('al-bar').value = state.bar || '';
   ['fry', 'grill'].forEach(function (k) {
@@ -331,6 +404,12 @@ Todo funciona en el navegador: no se envía nada a ningún sitio (el borrador se
     var t = document.title; document.title = 'Alergenos ' + (state.bar || 'mi local');
     window.print();
     setTimeout(function () { document.title = t; }, 1000);
+  });
+  $('al-xlsx').addEventListener('click', function () {
+    var a = document.createElement('a'), url = URL.createObjectURL(buildXlsx());
+    a.href = url; a.download = fileName('xlsx'); document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+    count('excel');
   });
 
   render();
