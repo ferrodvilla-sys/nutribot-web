@@ -102,4 +102,4 @@ Una dieta muy restrictiva durante mucho tiempo puede dejarte sin nutrientes impo
 
 Si marcas **Histamina** en tu perfil, Nutribot te avisa con un **«Ojo»** en los productos que escaneas y en los platos de la **carta** de un restaurante que suelen llevar más (curados, conservas de pescado, vino…). Como cuenta la cantidad, es un aviso para que lo tengas en cuenta, no una prohibición.
 
-Y si apuntas lo que comes y **cómo te encuentras**, con los días **Patrones** te dice si algo coincide con tus molestias. Son pistas para llevar a la consulta, no diagnósticos.
+Y si apuntas lo que comes y **cómo te encuentras**, con los días **Patrones** te dice si algo coincide con tus molestias. Son pistas para llevar a la consulta, no diagnósticos. Lo tienes todo explicado en [Nutribot para la histamina](/histamina/).
