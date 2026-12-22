@@ -46,10 +46,10 @@
   grupo: Para ti
   corto: comprobador de aditivos
   texto: Escribe un código (E621), un nombre o pega la lista de ingredientes y te dice qué es cada aditivo y cuáles conviene vigilar.
-- titulo: Tabla de alérgenos para restaurantes
+- titulo: Tabla de alérgenos para restaurante (Excel y PDF)
   url: /restaurantes/alergenos/
   icono: shield
   precio: Gratis
   grupo: Para negocios
   corto: tabla de alérgenos para tu bar
-  texto: Escribe tus platos o pega tu carta. Te proponemos los 14 alérgenos de cada plato y descargas la tabla y el cartel en PDF.
+  texto: Escribe tus platos o pega tu carta. Te proponemos los 14 alérgenos de cada plato y descargas la tabla en Excel o en PDF, con el cartel.

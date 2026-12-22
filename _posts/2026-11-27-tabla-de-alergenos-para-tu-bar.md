@@ -11,7 +11,7 @@ preguntas:
   - p: "¿Cómo hago la tabla de alérgenos de mi bar?"
     r: "Haz una lista de todos tus platos, apunta los ingredientes de cada uno (incluidas salsas, rebozados y caldos) y marca cuáles de los 14 alérgenos lleva. Con la herramienta gratis de Nutribot escribes los platos o pegas la carta, te propone ingredientes y alérgenos, los revisas y descargas la tabla y el cartel en PDF."
   - p: "¿Hay una plantilla de tabla de alérgenos gratis?"
-    r: "Sí. En nutribot.eu/restaurantes/alergenos/ puedes hacerla gratis, sin registrarte, y descargarla en PDF lista para imprimir: la tabla con los 14 alérgenos en columnas y un cartel para la pared."
+    r: "Sí. En nutribot.eu/restaurantes/alergenos/ puedes hacerla gratis, sin registrarte, y descargarla en Excel (para seguir cambiándola) o en PDF lista para imprimir: la tabla con los 14 alérgenos en columnas y un cartel para la pared."
   - p: "¿Cada cuánto tengo que actualizar la tabla?"
     r: "Cada vez que cambies un plato, una receta o un proveedor. Un cambio de marca de tomate frito o de pan rallado puede añadir un alérgeno sin que te des cuenta."
   - p: "¿Tengo que poner las trazas?"

@@ -475,6 +475,8 @@ svg.fill { fill: currentColor; stroke: none; }
 .al-by strong { color: var(--primary); }
 .al-by em { font-style: normal; font-weight: 700; color: var(--accent); }
 .al-by small { display: block; font-family: var(--font-body); font-size: 14px; font-weight: 600; color: var(--muted); letter-spacing: .02em; }
+.al-h1-sub { white-space: nowrap; font-size: .62em; color: var(--muted); font-weight: 700; }
+.page.alergenos .ad-actions .btn { margin: 0; }
 .al-step { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); margin: 20px 0; }
 .al-step h2 { display: flex; align-items: center; gap: 10px; font-size: 21px; margin: 0 0 12px; }
 .al-step h2 small { font-size: 14px; color: var(--muted); font-weight: 600; }
