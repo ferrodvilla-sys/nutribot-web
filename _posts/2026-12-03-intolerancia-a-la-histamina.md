@@ -4,13 +4,15 @@ description: "Por qué algunos días te da dolor de cabeza o hinchazón con lo d
 image: /assets/img/posts/intolerancia-a-la-histamina.jpg
 tema: Alergias
 etiquetas: [histamina, hinchazon]
-keywords: [intolerancia a la histamina, déficit de DAO, alimentos con histamina, dieta baja en histamina, histamina dolor de cabeza, histamina hinchazón, histamina vino, enzima DAO, síntomas intolerancia histamina]
+keywords: [intolerancia a la histamina, histaminosis, histaminosis alimentaria no alérgica, HANA, déficit de DAO, alimentos con histamina, dieta baja en histamina, histamina dolor de cabeza, histamina hinchazón, histamina vino, enzima DAO, síntomas intolerancia histamina]
 medico:
   - "Tienes molestias frecuentes después de comer, dolores de cabeza que se repiten o ronchas en la piel."
   - "Alguna vez has notado hinchazón de labios, lengua o garganta, o te ha costado respirar después de comer: eso necesita atención urgente."
   - "Antes de quitar muchos alimentos durante semanas, o de tomar suplementos de DAO por tu cuenta."
   - "Tomas medicamentos a diario: algunos pueden influir en cómo eliminas la histamina, y solo un profesional puede valorarlo."
 preguntas:
+  - p: "¿Qué es la histaminosis?"
+    r: "Es otro nombre que se usa en España para la intolerancia a la histamina. A menudo se habla de histaminosis alimentaria no alérgica (HANA): molestias por la histamina que llega con la comida, sin que sea una alergia. Muchas veces se relaciona con el déficit de DAO."
   - p: "¿Qué es el déficit de DAO?"
     r: "La DAO (diamino oxidasa) es la enzima que elimina en el intestino la histamina que llega con la comida. Cuando funciona peor, por causas genéticas, por algunos problemas intestinales, por algunos medicamentos o por el alcohol, la histamina puede acumularse y dar molestias."
   - p: "¿Qué síntomas da la intolerancia a la histamina?"
@@ -28,7 +30,7 @@ fuentes:
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8069563/
 ---
 
-Una tabla de embutidos con queso curado y una copa de vino. Al rato, **dolor de cabeza**, la cara **colorada** o la tripa **hinchada**. Y lo raro: el jamón solo, otro día, no te hizo nada. Cuando pasa esto, una de las cosas que se mira es la **histamina**.
+Una tabla de embutidos con queso curado y una copa de vino. Al rato, **dolor de cabeza**, la cara **colorada** o la tripa **hinchada**. Y lo raro: el jamón solo, otro día, no te hizo nada. Cuando pasa esto, una de las cosas que se mira es la **histamina** (también se habla de **histaminosis**).
 
 **En resumen:** la histamina está de forma natural en muchos alimentos, sobre todo en los **curados, fermentados y conservas**. Una enzima del intestino, la **DAO**, se encarga de eliminarla. Si funciona peor, la histamina puede **acumularse** y dar molestias. Lo que suele contar es **la cantidad que juntas**, no un alimento suelto. Y no hay una prueba única y fiable: el diagnóstico lo hace un profesional.
 

@@ -1,13 +1,13 @@
 ---
 app_tema: histamina
 layout: landing
-title: "App para la histamina: avisos al escanear y diario de comidas y síntomas"
+title: "App para la histamina e histaminosis: avisos al escanear y diario de comidas y síntomas"
 description: "Marca histamina en tu perfil y Nutribot te avisa en el súper y en la carta del restaurante de lo que suele llevar más. Apunta cómo te encuentras y mira qué coincide con tus molestias. Empieza gratis, sin tarjeta."
-keywords: [app histamina, intolerancia a la histamina app, déficit de DAO app, alimentos con histamina, dieta baja en histamina, escanear histamina, diario de comidas y síntomas histamina]
+keywords: [app histamina, histaminosis, histaminosis alimentaria, HANA, intolerancia a la histamina app, déficit de DAO app, alimentos con histamina, dieta baja en histamina, escanear histamina, diario de comidas y síntomas histamina]
 permalink: /histamina/
 campana: histamina
 temas: [Alergias]
-etiqueta: Para la intolerancia a la histamina y el déficit de DAO
+etiqueta: Para la histaminosis, la intolerancia a la histamina y el déficit de DAO
 titular: "Con la histamina cuenta <em>lo que juntas</em>"
 entradilla: "Un día el jamón no te hace nada y otro, con queso curado y una copa de vino, acabas con dolor de cabeza o la tripa hinchada. Nutribot te avisa de lo que suele llevar más histamina y te ayuda a ver qué coincide con tus molestias, para que lo hables con tu profesional con datos."
 ventajas:
@@ -38,6 +38,8 @@ ayuda:
     texto: "La dieta baja en histamina se hace unas semanas y con un profesional, para luego ver cuánto toleras. Comparte un informe con lo que comes y cómo te encuentras con tu médico o tu dietista-nutricionista: así la conversación parte de datos reales, no de memoria."
     captura: informes.jpg
 preguntas:
+  - p: "¿Histaminosis e intolerancia a la histamina es lo mismo?"
+    r: "Se usan casi como sinónimos. En España también se habla de histaminosis alimentaria no alérgica (HANA): molestias por la histamina que llega con la comida, muchas veces relacionadas con el déficit de DAO. Nutribot te sirve igual se llame como se llame: marca Histamina en tu perfil."
   - p: "¿Nutribot me dice si tengo intolerancia a la histamina o déficit de DAO?"
     r: "No. Nutribot te enseña coincidencias entre lo que comes y cómo te encuentras. Son pistas para comentar con un profesional sanitario, que es quien puede valorar qué pasa."
   - p: "¿Me dice si un producto es apto para la histamina?"
