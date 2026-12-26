@@ -39,7 +39,7 @@ Algunos llegan a la mesa con los microorganismos **vivos** (yogur, kéfir, chucr
 
 ## Los más de moda, uno a uno
 
-- **Kéfir de leche:** como un yogur líquido, algo ácido. Lleva **menos lactosa que la leche**, pero **no está libre de ella**. Hay kéfir **sin lactosa**.
+- **Kéfir de leche:** como un yogur líquido, algo ácido. Lleva **menos lactosa que la leche**, pero **no está libre de ella**. Hay kéfir **sin lactosa**. Más detalle en la [ficha del kéfir](/alimentos/kefir/).
 - **Kéfir de agua:** sin leche, hecho con agua y azúcar o zumo. Suele tener algo de **gas**.
 - **Kombucha:** té fermentado, con **burbujas**. Muchas llevan **azúcar o zumo** añadido, y puede tener un poquito de alcohol.
 - **Chucrut:** col fermentada. Lleva bastante **sal**.
