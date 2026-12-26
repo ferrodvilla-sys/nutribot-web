@@ -34,6 +34,8 @@ Una tabla de embutidos con queso curado y una copa de vino. Al rato, **dolor de 
 
 **En resumen:** la histamina está de forma natural en muchos alimentos, sobre todo en los **curados, fermentados y conservas**. Una enzima del intestino, la **DAO**, se encarga de eliminarla. Si funciona peor, la histamina puede **acumularse** y dar molestias. Lo que suele contar es **la cantidad que juntas**, no un alimento suelto. Y no hay una prueba única y fiable: el diagnóstico lo hace un profesional.
 
+{% include video-caso.html slug="reel-histamina" texto="¿Por qué hoy sí y ayer no? La histamina, en 30 segundos." %}
+
 ## Qué es la histamina y qué hace la DAO
 
 La histamina es una sustancia que el propio cuerpo fabrica (interviene, por ejemplo, en las alergias), pero que también llega con la comida. Se forma cuando las bacterias transforman un componente de las proteínas, y por eso abunda en los alimentos **madurados, fermentados o que han pasado tiempo** desde que se elaboraron.

@@ -36,6 +36,14 @@ página viene cada descarga en Google Play (Play Console → Adquisición de usu
   </div>
 </section>
 
+{% if page.video %}
+<section class="steps">
+  <p class="kicker">En 30 segundos</p>
+  <h2>{{ page.video.titulo }}</h2>
+  {% include video-caso.html slug=page.video.slug texto=page.video.texto %}
+</section>
+{% endif %}
+
 <section class="features">
   <p class="kicker center">Cómo te ayuda Nutribot</p>
   <h2 class="center">{{ page.ayuda_titulo }}</h2>

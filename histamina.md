@@ -50,4 +50,8 @@ preguntas:
     r: "Coméntalo con tu médico. Y si alguna vez se te hinchan los labios, la lengua o la garganta, o te cuesta respirar después de comer, pide ayuda urgente."
 cierre: Empieza a mirar cuánta histamina juntas
 ilustracion: /assets/img/ilus/alergias.svg
+video:
+  slug: reel-histamina
+  titulo: "¿Por qué hoy sí y ayer no?"
+  texto: "Los síntomas, la suma y el aviso al escanear, en 30 segundos."
 ---
