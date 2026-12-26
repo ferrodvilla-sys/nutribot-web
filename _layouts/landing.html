@@ -14,8 +14,7 @@ página viene cada descarga en Google Play (Play Console → Adquisición de usu
       <h1>{{ page.titular }}</h1>
       <p class="subtitle">{{ page.entradilla }}</p>
       <div class="hero-actions">
-        <a class="btn btn-lg" href="{{ play }}">{% include icon.html name="play" %}Descárgala gratis</a>
-        {% include boton-ios.html clase="btn-lg" texto="En iPhone" %}
+        {% include insignias.html play=play %}
       </div>
       {% include qr-play.html %}
       <ul class="hero-trust">
@@ -84,8 +83,7 @@ página viene cada descarga en Google Play (Play Console → Adquisición de usu
     <div class="cta-copy">
       <h2>{{ page.cierre }}</h2>
       <p>Empieza gratis, con todas las funciones y sin tarjeta.</p>
-      <a class="btn btn-light btn-lg" href="{{ play }}">{% include icon.html name="play" %}Descargar en Google Play</a>
-      {% include boton-ios.html clase="btn-light btn-lg" texto="Descargar en el App Store" %}
+      {% include insignias.html play=play %}
       {% include qr-play.html %}
     </div>
     <img class="ilus" src="{{ page.ilustracion | relative_url }}" alt="" width="480" height="400" loading="lazy">

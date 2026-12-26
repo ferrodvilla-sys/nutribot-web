@@ -703,3 +703,14 @@ svg.fill { fill: currentColor; stroke: none; }
   .nav-sub a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 14px; padding: 4px 2px; }
   .nav-sub a:hover { color: var(--primary); }
 }
+
+/* Insignias oficiales de Google Play y App Store (misma altura visible) */
+.insignias { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 6px 0 14px; }
+.insignias-centro { justify-content: center; }
+.insignia { display: inline-block; line-height: 0; transition: transform .15s; }
+.insignia:hover { transform: translateY(-2px); }
+.insignia-ios img { height: 50px; width: auto; }
+/* La de Google trae margen transparente alrededor: se recorta para que mida lo mismo que la de Apple */
+.insignia-play { overflow: hidden; height: 50px; border-radius: 9px; }
+.insignia-play img { display: block; height: 66px; width: auto; margin: -8px -9px; }
+@media (max-width: 900px) { .cta-inner .insignias { justify-content: center; } }

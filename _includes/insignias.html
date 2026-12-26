@@ -1,0 +1,9 @@
+{% comment %}
+Insignias oficiales de las tiendas (petición de Fernando, 26 dic 2026), sin modificar, enlazadas desde
+los servidores de Google y Apple. "play" lleva el enlace de Google Play con su referrer de campaña;
+si no se pasa, el normal. "centro" las centra (cajas con texto centrado).
+{% endcomment %}
+<div class="insignias{% if include.centro %} insignias-centro{% endif %}">
+  <a class="insignia insignia-play" href="{{ include.play | default: site.play_store_url }}"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/es_badge_web_generic.png" alt="Disponible en Google Play" width="646" height="250" loading="lazy"></a>
+  <a class="insignia insignia-ios" href="{{ site.app_store_url }}"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/es-es?releaseDate=1765843200" alt="Consíguelo en el App Store" width="120" height="40" loading="lazy"></a>
+</div>
